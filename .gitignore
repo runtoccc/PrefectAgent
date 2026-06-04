@@ -1,0 +1,39 @@
+# Node
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Environment files
+.env
+.env.local
+.env.prod
+.env.test
+backend/.env.local
+backend/.env.prod
+backend/.env.test
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Local data volumes
+data/*
+!data/postgres/
+!data/postgres/.gitkeep
+!data/redis/
+!data/redis/.gitkeep
+!data/vector-db/
+!data/vector-db/.gitkeep

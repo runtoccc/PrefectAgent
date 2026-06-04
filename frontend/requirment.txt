@@ -1,0 +1,25 @@
+Runtime dependencies:
+- clsx
+- eventsource-parser
+- framer-motion
+- highlight.js
+- lucide-react
+- next
+- react
+- react-dom
+- react-markdown
+- rehype-highlight
+- remark-gfm
+- tailwind-merge
+
+Dev dependencies:
+
+- @tailwindcss/postcss
+- @types/node
+- @types/react
+- @types/react-dom
+- eslint
+- eslint-config-next
+- postcss
+- tailwindcss
+- typescript

@@ -1,0 +1,2768 @@
+[inspect-neo4j-schema 20:55:01] 输出文件: /home/pengga/PerfectAgent/backend/tests/neo4j/inspect_neo4j_schema_output.txt
+[inspect-neo4j-schema 20:55:01] 脚本启动
+[inspect-neo4j-schema 20:55:01] 进入阶段: 节点类型与属性统计
+[inspect-neo4j-schema 20:55:01] 开始查询: node_overview
+[inspect-neo4j-schema 20:55:05] 完成查询: node_overview，耗时 4.51s，返回 12 行
+
+=== 原始查询结果: node_overview ===
+params: {}
+rows:
+[
+  {
+    "entity_type": "LiteraturePhenotype",
+    "node_count": 76895,
+    "property_keys": [
+      "node_id",
+      "name",
+      "source_type",
+      "original_object_type"
+    ]
+  },
+  {
+    "entity_type": "Transcript",
+    "node_count": 59876,
+    "property_keys": [
+      "node_id",
+      "symbol",
+      "name",
+      "source_type",
+      "biotype",
+      "transcript_id",
+      "transcript_symbol"
+    ]
+  },
+  {
+    "entity_type": "Protein",
+    "node_count": 46060,
+    "property_keys": [
+      "node_id",
+      "symbol",
+      "name",
+      "source_type",
+      "uniprot_accession",
+      "protein_id",
+      "protein_symbol"
+    ]
+  },
+  {
+    "entity_type": "Gene",
+    "node_count": 32520,
+    "property_keys": [
+      "node_id",
+      "symbol",
+      "name",
+      "source_type",
+      "gene_id",
+      "gene_symbol",
+      "biotype",
+      "uniprot_accession"
+    ]
+  },
+  {
+    "entity_type": "LiteratureProcess",
+    "node_count": 28013,
+    "property_keys": [
+      "node_id",
+      "name",
+      "source_type",
+      "original_object_type"
+    ]
+  },
+  {
+    "entity_type": "LiteratureAnatomy",
+    "node_count": 23519,
+    "property_keys": [
+      "node_id",
+      "name",
+      "source_type",
+      "original_object_type"
+    ]
+  },
+  {
+    "entity_type": "GO_Term",
+    "node_count": 10645,
+    "property_keys": [
+      "node_id",
+      "name",
+      "source_type",
+      "go_id",
+      "definition",
+      "aspect"
+    ]
+  },
+  {
+    "entity_type": "NonCodingRNA",
+    "node_count": 8087,
+    "property_keys": [
+      "node_id",
+      "symbol",
+      "name",
+      "source_type",
+      "biotype",
+      "transcript_id",
+      "transcript_symbol"
+    ]
+  },
+  {
+    "entity_type": "LiteratureGene",
+    "node_count": 7713,
+    "property_keys": [
+      "node_id",
+      "zfin_id",
+      "symbol",
+      "name",
+      "original_text",
+      "source_type"
+    ]
+  },
+  {
+    "entity_type": "LiteratureDisease",
+    "node_count": 1602,
+    "property_keys": [
+      "node_id",
+      "name",
+      "source_type",
+      "original_object_type"
+    ]
+  },
+  {
+    "entity_type": "miRNA",
+    "node_count": 435,
+    "property_keys": [
+      "node_id",
+      "symbol",
+      "name",
+      "source_type",
+      "biotype",
+      "transcript_id",
+      "transcript_symbol"
+    ]
+  },
+  {
+    "entity_type": "Pathway",
+    "node_count": 195,
+    "property_keys": [
+      "node_id",
+      "name",
+      "source_type",
+      "pathway_id"
+    ]
+  }
+]
+[inspect-neo4j-schema 20:55:05] 开始查询: node_samples
+[inspect-neo4j-schema 20:55:08] 完成查询: node_samples，耗时 2.18s，返回 12 行
+
+=== 原始查询结果: node_samples ===
+params: {"sample_limit": 3}
+rows:
+[
+  {
+    "entity_type": "GO_Term",
+    "sample_nodes": [
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:276198",
+        "labels": [
+          "GO_Term"
+        ],
+        "properties": {
+          "aspect": "",
+          "definition": "Catalysis of the transfer of a mannose residue to an oligosaccharide, forming an alpha-(1->6) linkage.",
+          "go_id": "GO:0000009",
+          "name": "alpha-1,6-mannosyltransferase activity",
+          "node_id": "GO::GO:0000009",
+          "source_type": "network"
+        }
+      },
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:276199",
+        "labels": [
+          "GO_Term"
+        ],
+        "properties": {
+          "aspect": "",
+          "definition": "The repair of single strand breaks in DNA. Repair of such breaks is mediated by the same enzyme systems as are used in base excision repair.",
+          "go_id": "GO:0000012",
+          "name": "single strand break repair",
+          "node_id": "GO::GO:0000012",
+          "source_type": "network"
+        }
+      },
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:276200",
+        "labels": [
+          "GO_Term"
+        ],
+        "properties": {
+          "aspect": "",
+          "definition": "",
+          "go_id": "GO:0000014",
+          "name": "",
+          "node_id": "GO::GO:0000014",
+          "source_type": "network"
+        }
+      }
+    ]
+  },
+  {
+    "entity_type": "Gene",
+    "sample_nodes": [
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:137742",
+        "labels": [
+          "Gene"
+        ],
+        "properties": {
+          "biotype": "protein_coding",
+          "gene_id": "ENSDARG00000000001",
+          "gene_symbol": "slc35a5",
+          "name": "slc35a5",
+          "node_id": "GENE::ENSDARG00000000001",
+          "source_type": "network",
+          "symbol": "slc35a5",
+          "uniprot_accession": "Q90X48"
+        }
+      },
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:137743",
+        "labels": [
+          "Gene"
+        ],
+        "properties": {
+          "biotype": "protein_coding",
+          "gene_id": "ENSDARG00000000002",
+          "gene_symbol": "ccdc80",
+          "name": "ccdc80",
+          "node_id": "GENE::ENSDARG00000000002",
+          "source_type": "network",
+          "symbol": "ccdc80",
+          "uniprot_accession": "Q90X49-1"
+        }
+      },
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:137744",
+        "labels": [
+          "Gene"
+        ],
+        "properties": {
+          "biotype": "protein_coding",
+          "gene_id": "ENSDARG00000000018",
+          "gene_symbol": "nrf1",
+          "name": "nrf1",
+          "node_id": "GENE::ENSDARG00000000018",
+          "source_type": "network",
+          "symbol": "nrf1",
+          "uniprot_accession": "Q90X44-2"
+        }
+      }
+    ]
+  },
+  {
+    "entity_type": "LiteratureAnatomy",
+    "sample_nodes": [
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:112621",
+        "labels": [
+          "LiteratureAnatomy"
+        ],
+        "properties": {
+          "name": "dorsal blastomeres",
+          "node_id": "ANATOMY::dorsal blastomeres",
+          "original_object_type": "ANATOMY",
+          "source_type": "literature"
+        }
+      },
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:112622",
+        "labels": [
+          "LiteratureAnatomy"
+        ],
+        "properties": {
+          "name": "dorsal yolk syncytial layer",
+          "node_id": "ANATOMY::dorsal yolk syncytial layer",
+          "original_object_type": "ANATOMY",
+          "source_type": "literature"
+        }
+      },
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:112623",
+        "labels": [
+          "LiteratureAnatomy"
+        ],
+        "properties": {
+          "name": "dorsal blastomeres at the mid-blastula stage",
+          "node_id": "ANATOMY::dorsal blastomeres at the mid-blastula stage",
+          "original_object_type": "ANATOMY",
+          "source_type": "literature"
+        }
+      }
+    ]
+  },
+  {
+    "entity_type": "LiteratureDisease",
+    "sample_nodes": [
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:136140",
+        "labels": [
+          "LiteratureDisease"
+        ],
+        "properties": {
+          "name": "BDNF-related neurodevelopmental diseases",
+          "node_id": "OTHER::bdnf-related neurodevelopmental diseases",
+          "original_object_type": "OTHER",
+          "source_type": "literature"
+        }
+      },
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:136141",
+        "labels": [
+          "LiteratureDisease"
+        ],
+        "properties": {
+          "name": "spinal muscular atrophy (SMA)",
+          "node_id": "OTHER::spinal muscular atrophy (sma)",
+          "original_object_type": "OTHER",
+          "source_type": "literature"
+        }
+      },
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:136142",
+        "labels": [
+          "LiteratureDisease"
+        ],
+        "properties": {
+          "name": "SMA diseases",
+          "node_id": "OTHER::sma diseases",
+          "original_object_type": "OTHER",
+          "source_type": "literature"
+        }
+      }
+    ]
+  },
+  {
+    "entity_type": "LiteratureGene",
+    "sample_nodes": [
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:0",
+        "labels": [
+          "LiteratureGene"
+        ],
+        "properties": {
+          "name": "nebel",
+          "node_id": "LIT_GENE::ZDB-GENE-070117-2518",
+          "original_text": "nebel",
+          "source_type": "literature",
+          "symbol": "nebel",
+          "zfin_id": "ZDB-GENE-070117-2518"
+        }
+      },
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:1",
+        "labels": [
+          "LiteratureGene"
+        ],
+        "properties": {
+          "name": "dharma",
+          "node_id": "LIT_GENE::ZDB-GENE-990415-22",
+          "original_text": "dharma",
+          "source_type": "literature",
+          "symbol": "dharma",
+          "zfin_id": "ZDB-GENE-990415-22"
+        }
+      },
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:2",
+        "labels": [
+          "LiteratureGene"
+        ],
+        "properties": {
+          "name": "dla",
+          "node_id": "LIT_GENE::ZDB-GENE-980526-29",
+          "original_text": "deltaA",
+          "source_type": "literature",
+          "symbol": "dla",
+          "zfin_id": "ZDB-GENE-980526-29"
+        }
+      }
+    ]
+  },
+  {
+    "entity_type": "LiteraturePhenotype",
+    "sample_nodes": [
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:7713",
+        "labels": [
+          "LiteraturePhenotype"
+        ],
+        "properties": {
+          "name": "reduced furrow-associated microtubule",
+          "node_id": "PHENOTYPE::reduced furrow-associated microtubule",
+          "original_object_type": "PHENOTYPE",
+          "source_type": "literature"
+        }
+      },
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:7714",
+        "labels": [
+          "LiteraturePhenotype"
+        ],
+        "properties": {
+          "name": "cellularization defects",
+          "node_id": "PHENOTYPE::cellularization defects",
+          "original_object_type": "PHENOTYPE",
+          "source_type": "literature"
+        }
+      },
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:7715",
+        "labels": [
+          "LiteraturePhenotype"
+        ],
+        "properties": {
+          "name": "defective asymmetric segregation of germ plasm",
+          "node_id": "PHENOTYPE::defective asymmetric segregation of germ plasm",
+          "original_object_type": "PHENOTYPE",
+          "source_type": "literature"
+        }
+      }
+    ]
+  },
+  {
+    "entity_type": "LiteratureProcess",
+    "sample_nodes": [
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:84608",
+        "labels": [
+          "LiteratureProcess"
+        ],
+        "properties": {
+          "name": "movement of vasa RNA and other germ plasm components along the forming furrow",
+          "node_id": "PROCESS::movement of vasa rna and other germ plasm components along the forming furrow",
+          "original_object_type": "PROCESS",
+          "source_type": "literature"
+        }
+      },
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:84609",
+        "labels": [
+          "LiteratureProcess"
+        ],
+        "properties": {
+          "name": "germ plasm migration",
+          "node_id": "PROCESS::germ plasm migration",
+          "original_object_type": "PROCESS",
+          "source_type": "literature"
+        }
+      },
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:84610",
+        "labels": [
+          "LiteratureProcess"
+        ],
+        "properties": {
+          "name": "germ plasm segregation",
+          "node_id": "PROCESS::germ plasm segregation",
+          "original_object_type": "PROCESS",
+          "source_type": "literature"
+        }
+      }
+    ]
+  },
+  {
+    "entity_type": "NonCodingRNA",
+    "sample_nodes": [
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:216322",
+        "labels": [
+          "NonCodingRNA",
+          "Transcript"
+        ],
+        "properties": {
+          "biotype": "lincRNA",
+          "name": "si:dkey-199m13.10-201",
+          "node_id": "TRANSCRIPT::ENSDART00000159919",
+          "source_type": "network",
+          "symbol": "si:dkey-199m13.10-201",
+          "transcript_id": "ENSDART00000159919",
+          "transcript_symbol": "si:dkey-199m13.10-201"
+        }
+      },
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:216325",
+        "labels": [
+          "NonCodingRNA",
+          "Transcript"
+        ],
+        "properties": {
+          "biotype": "processed_transcript",
+          "name": "si:dkey-285e18.1-201",
+          "node_id": "TRANSCRIPT::ENSDART00000151837",
+          "source_type": "network",
+          "symbol": "si:dkey-285e18.1-201",
+          "transcript_id": "ENSDART00000151837",
+          "transcript_symbol": "si:dkey-285e18.1-201"
+        }
+      },
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:216336",
+        "labels": [
+          "NonCodingRNA",
+          "Transcript"
+        ],
+        "properties": {
+          "biotype": "processed_transcript",
+          "name": "si:dkey-285e18.3-201",
+          "node_id": "TRANSCRIPT::ENSDART00000151985",
+          "source_type": "network",
+          "symbol": "si:dkey-285e18.3-201",
+          "transcript_id": "ENSDART00000151985",
+          "transcript_symbol": "si:dkey-285e18.3-201"
+        }
+      }
+    ]
+  },
+  {
+    "entity_type": "Pathway",
+    "sample_nodes": [
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:286843",
+        "labels": [
+          "Pathway"
+        ],
+        "properties": {
+          "name": "Glycolysis / Gluconeogenesis - Danio rerio (zebrafish)",
+          "node_id": "PATHWAY::dre00010",
+          "pathway_id": "dre00010",
+          "source_type": "network"
+        }
+      },
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:286844",
+        "labels": [
+          "Pathway"
+        ],
+        "properties": {
+          "name": "Citrate cycle (TCA cycle) - Danio rerio (zebrafish)",
+          "node_id": "PATHWAY::dre00020",
+          "pathway_id": "dre00020",
+          "source_type": "network"
+        }
+      },
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:286845",
+        "labels": [
+          "Pathway"
+        ],
+        "properties": {
+          "name": "Pentose phosphate pathway - Danio rerio (zebrafish)",
+          "node_id": "PATHWAY::dre00030",
+          "pathway_id": "dre00030",
+          "source_type": "network"
+        }
+      }
+    ]
+  },
+  {
+    "entity_type": "Protein",
+    "sample_nodes": [
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:170262",
+        "labels": [
+          "Protein"
+        ],
+        "properties": {
+          "name": "",
+          "node_id": "PROTEIN::ENSDARP00000005747",
+          "protein_id": "ENSDARP00000005747",
+          "protein_symbol": "fgfr1op2",
+          "source_type": "network",
+          "symbol": "",
+          "uniprot_accession": ""
+        }
+      },
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:170263",
+        "labels": [
+          "Protein"
+        ],
+        "properties": {
+          "name": "",
+          "node_id": "PROTEIN::ENSDARP00000125405",
+          "protein_id": "ENSDARP00000125405",
+          "protein_symbol": "si:dkey-21h14.11",
+          "source_type": "network",
+          "symbol": "",
+          "uniprot_accession": ""
+        }
+      },
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:170264",
+        "labels": [
+          "Protein"
+        ],
+        "properties": {
+          "name": "",
+          "node_id": "PROTEIN::ENSDARP00000098682",
+          "protein_id": "ENSDARP00000098682",
+          "protein_symbol": "si:dkey-285e18.2",
+          "source_type": "network",
+          "symbol": "",
+          "uniprot_accession": ""
+        }
+      }
+    ]
+  },
+  {
+    "entity_type": "Transcript",
+    "sample_nodes": [
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:216322",
+        "labels": [
+          "NonCodingRNA",
+          "Transcript"
+        ],
+        "properties": {
+          "biotype": "lincRNA",
+          "name": "si:dkey-199m13.10-201",
+          "node_id": "TRANSCRIPT::ENSDART00000159919",
+          "source_type": "network",
+          "symbol": "si:dkey-199m13.10-201",
+          "transcript_id": "ENSDART00000159919",
+          "transcript_symbol": "si:dkey-199m13.10-201"
+        }
+      },
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:216323",
+        "labels": [
+          "Transcript"
+        ],
+        "properties": {
+          "biotype": "protein_coding",
+          "name": "fgfr1op2-201",
+          "node_id": "TRANSCRIPT::ENSDART00000021139",
+          "source_type": "network",
+          "symbol": "fgfr1op2-201",
+          "transcript_id": "ENSDART00000021139",
+          "transcript_symbol": "fgfr1op2-201"
+        }
+      },
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:216324",
+        "labels": [
+          "Transcript"
+        ],
+        "properties": {
+          "biotype": "protein_coding",
+          "name": "fgfr1op2-202",
+          "node_id": "TRANSCRIPT::ENSDART00000144356",
+          "source_type": "network",
+          "symbol": "fgfr1op2-202",
+          "transcript_id": "ENSDART00000144356",
+          "transcript_symbol": "fgfr1op2-202"
+        }
+      }
+    ]
+  },
+  {
+    "entity_type": "miRNA",
+    "sample_nodes": [
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:219348",
+        "labels": [
+          "NonCodingRNA",
+          "Transcript",
+          "miRNA"
+        ],
+        "properties": {
+          "biotype": "miRNA",
+          "name": "mirlet7a-3-201",
+          "node_id": "TRANSCRIPT::ENSDART00000117708",
+          "source_type": "network",
+          "symbol": "mirlet7a-3-201",
+          "transcript_id": "ENSDART00000117708",
+          "transcript_symbol": "mirlet7a-3-201"
+        }
+      },
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:219349",
+        "labels": [
+          "NonCodingRNA",
+          "Transcript",
+          "miRNA"
+        ],
+        "properties": {
+          "biotype": "miRNA",
+          "name": "mir738-201",
+          "node_id": "TRANSCRIPT::ENSDART00000190766",
+          "source_type": "network",
+          "symbol": "mir738-201",
+          "transcript_id": "ENSDART00000190766",
+          "transcript_symbol": "mir738-201"
+        }
+      },
+      {
+        "element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:219357",
+        "labels": [
+          "NonCodingRNA",
+          "Transcript",
+          "miRNA"
+        ],
+        "properties": {
+          "biotype": "miRNA",
+          "name": "dre-mir-430c-13-201",
+          "node_id": "TRANSCRIPT::ENSDART00000190135",
+          "source_type": "network",
+          "symbol": "dre-mir-430c-13-201",
+          "transcript_id": "ENSDART00000190135",
+          "transcript_symbol": "dre-mir-430c-13-201"
+        }
+      }
+    ]
+  }
+]
+
+=== 节点类型与属性 ===
+- LiteraturePhenotype: 76895
+  properties: node_id, name, source_type, original_object_type
+  sample_1: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:7713", "labels": ["LiteraturePhenotype"], "properties": {"name": "reduced furrow-associated microtubule", "node_id": "PHENOTYPE::reduced furrow-associated microtubule", "original_object_type": "PHENOTYPE", "source_type": "literature"}}
+  sample_2: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:7714", "labels": ["LiteraturePhenotype"], "properties": {"name": "cellularization defects", "node_id": "PHENOTYPE::cellularization defects", "original_object_type": "PHENOTYPE", "source_type": "literature"}}
+  sample_3: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:7715", "labels": ["LiteraturePhenotype"], "properties": {"name": "defective asymmetric segregation of germ plasm", "node_id": "PHENOTYPE::defective asymmetric segregation of germ plasm", "original_object_type": "PHENOTYPE", "source_type": "literature"}}
+- Transcript: 59876
+  properties: node_id, symbol, name, source_type, biotype, transcript_id, transcript_symbol
+  sample_1: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:216322", "labels": ["NonCodingRNA", "Transcript"], "properties": {"biotype": "lincRNA", "name": "si:dkey-199m13.10-201", "node_id": "TRANSCRIPT::ENSDART00000159919", "source_type": "network", "symbol": "si:dkey-199m13.10-201", "transcript_id": "ENSDART00000159919", "transcript_symbol": "si:dkey-199m13.10-201"}}
+  sample_2: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:216323", "labels": ["Transcript"], "properties": {"biotype": "protein_coding", "name": "fgfr1op2-201", "node_id": "TRANSCRIPT::ENSDART00000021139", "source_type": "network", "symbol": "fgfr1op2-201", "transcript_id": "ENSDART00000021139", "transcript_symbol": "fgfr1op2-201"}}
+  sample_3: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:216324", "labels": ["Transcript"], "properties": {"biotype": "protein_coding", "name": "fgfr1op2-202", "node_id": "TRANSCRIPT::ENSDART00000144356", "source_type": "network", "symbol": "fgfr1op2-202", "transcript_id": "ENSDART00000144356", "transcript_symbol": "fgfr1op2-202"}}
+- Protein: 46060
+  properties: node_id, symbol, name, source_type, uniprot_accession, protein_id, protein_symbol
+  sample_1: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:170262", "labels": ["Protein"], "properties": {"name": "", "node_id": "PROTEIN::ENSDARP00000005747", "protein_id": "ENSDARP00000005747", "protein_symbol": "fgfr1op2", "source_type": "network", "symbol": "", "uniprot_accession": ""}}
+  sample_2: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:170263", "labels": ["Protein"], "properties": {"name": "", "node_id": "PROTEIN::ENSDARP00000125405", "protein_id": "ENSDARP00000125405", "protein_symbol": "si:dkey-21h14.11", "source_type": "network", "symbol": "", "uniprot_accession": ""}}
+  sample_3: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:170264", "labels": ["Protein"], "properties": {"name": "", "node_id": "PROTEIN::ENSDARP00000098682", "protein_id": "ENSDARP00000098682", "protein_symbol": "si:dkey-285e18.2", "source_type": "network", "symbol": "", "uniprot_accession": ""}}
+- Gene: 32520
+  properties: node_id, symbol, name, source_type, gene_id, gene_symbol, biotype, uniprot_accession
+  sample_1: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:137742", "labels": ["Gene"], "properties": {"biotype": "protein_coding", "gene_id": "ENSDARG00000000001", "gene_symbol": "slc35a5", "name": "slc35a5", "node_id": "GENE::ENSDARG00000000001", "source_type": "network", "symbol": "slc35a5", "uniprot_accession": "Q90X48"}}
+  sample_2: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:137743", "labels": ["Gene"], "properties": {"biotype": "protein_coding", "gene_id": "ENSDARG00000000002", "gene_symbol": "ccdc80", "name": "ccdc80", "node_id": "GENE::ENSDARG00000000002", "source_type": "network", "symbol": "ccdc80", "uniprot_accession": "Q90X49-1"}}
+  sample_3: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:137744", "labels": ["Gene"], "properties": {"biotype": "protein_coding", "gene_id": "ENSDARG00000000018", "gene_symbol": "nrf1", "name": "nrf1", "node_id": "GENE::ENSDARG00000000018", "source_type": "network", "symbol": "nrf1", "uniprot_accession": "Q90X44-2"}}
+- LiteratureProcess: 28013
+  properties: node_id, name, source_type, original_object_type
+  sample_1: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:84608", "labels": ["LiteratureProcess"], "properties": {"name": "movement of vasa RNA and other germ plasm components along the forming furrow", "node_id": "PROCESS::movement of vasa rna and other germ plasm components along the forming furrow", "original_object_type": "PROCESS", "source_type": "literature"}}
+  sample_2: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:84609", "labels": ["LiteratureProcess"], "properties": {"name": "germ plasm migration", "node_id": "PROCESS::germ plasm migration", "original_object_type": "PROCESS", "source_type": "literature"}}
+  sample_3: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:84610", "labels": ["LiteratureProcess"], "properties": {"name": "germ plasm segregation", "node_id": "PROCESS::germ plasm segregation", "original_object_type": "PROCESS", "source_type": "literature"}}
+- LiteratureAnatomy: 23519
+  properties: node_id, name, source_type, original_object_type
+  sample_1: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:112621", "labels": ["LiteratureAnatomy"], "properties": {"name": "dorsal blastomeres", "node_id": "ANATOMY::dorsal blastomeres", "original_object_type": "ANATOMY", "source_type": "literature"}}
+  sample_2: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:112622", "labels": ["LiteratureAnatomy"], "properties": {"name": "dorsal yolk syncytial layer", "node_id": "ANATOMY::dorsal yolk syncytial layer", "original_object_type": "ANATOMY", "source_type": "literature"}}
+  sample_3: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:112623", "labels": ["LiteratureAnatomy"], "properties": {"name": "dorsal blastomeres at the mid-blastula stage", "node_id": "ANATOMY::dorsal blastomeres at the mid-blastula stage", "original_object_type": "ANATOMY", "source_type": "literature"}}
+- GO_Term: 10645
+  properties: node_id, name, source_type, go_id, definition, aspect
+  sample_1: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:276198", "labels": ["GO_Term"], "properties": {"aspect": "", "definition": "Catalysis of the transfer of a mannose residue to an oligosaccharide, forming an alpha-(1->6) linkage.", "go_id": "GO:0000009", "name": "alpha-1,6-mannosyltransferase activity", "node_id": "GO::GO:0000009", "source_type": "network"}}
+  sample_2: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:276199", "labels": ["GO_Term"], "properties": {"aspect": "", "definition": "The repair of single strand breaks in DNA. Repair of such breaks is mediated by the same enzyme systems as are used in base excision repair.", "go_id": "GO:0000012", "name": "single strand break repair", "node_id": "GO::GO:0000012", "source_type": "network"}}
+  sample_3: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:276200", "labels": ["GO_Term"], "properties": {"aspect": "", "definition": "", "go_id": "GO:0000014", "name": "", "node_id": "GO::GO:0000014", "source_type": "network"}}
+- NonCodingRNA: 8087
+  properties: node_id, symbol, name, source_type, biotype, transcript_id, transcript_symbol
+  sample_1: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:216322", "labels": ["NonCodingRNA", "Transcript"], "properties": {"biotype": "lincRNA", "name": "si:dkey-199m13.10-201", "node_id": "TRANSCRIPT::ENSDART00000159919", "source_type": "network", "symbol": "si:dkey-199m13.10-201", "transcript_id": "ENSDART00000159919", "transcript_symbol": "si:dkey-199m13.10-201"}}
+  sample_2: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:216325", "labels": ["NonCodingRNA", "Transcript"], "properties": {"biotype": "processed_transcript", "name": "si:dkey-285e18.1-201", "node_id": "TRANSCRIPT::ENSDART00000151837", "source_type": "network", "symbol": "si:dkey-285e18.1-201", "transcript_id": "ENSDART00000151837", "transcript_symbol": "si:dkey-285e18.1-201"}}
+  sample_3: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:216336", "labels": ["NonCodingRNA", "Transcript"], "properties": {"biotype": "processed_transcript", "name": "si:dkey-285e18.3-201", "node_id": "TRANSCRIPT::ENSDART00000151985", "source_type": "network", "symbol": "si:dkey-285e18.3-201", "transcript_id": "ENSDART00000151985", "transcript_symbol": "si:dkey-285e18.3-201"}}
+- LiteratureGene: 7713
+  properties: node_id, zfin_id, symbol, name, original_text, source_type
+  sample_1: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:0", "labels": ["LiteratureGene"], "properties": {"name": "nebel", "node_id": "LIT_GENE::ZDB-GENE-070117-2518", "original_text": "nebel", "source_type": "literature", "symbol": "nebel", "zfin_id": "ZDB-GENE-070117-2518"}}
+  sample_2: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:1", "labels": ["LiteratureGene"], "properties": {"name": "dharma", "node_id": "LIT_GENE::ZDB-GENE-990415-22", "original_text": "dharma", "source_type": "literature", "symbol": "dharma", "zfin_id": "ZDB-GENE-990415-22"}}
+  sample_3: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:2", "labels": ["LiteratureGene"], "properties": {"name": "dla", "node_id": "LIT_GENE::ZDB-GENE-980526-29", "original_text": "deltaA", "source_type": "literature", "symbol": "dla", "zfin_id": "ZDB-GENE-980526-29"}}
+- LiteratureDisease: 1602
+  properties: node_id, name, source_type, original_object_type
+  sample_1: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:136140", "labels": ["LiteratureDisease"], "properties": {"name": "BDNF-related neurodevelopmental diseases", "node_id": "OTHER::bdnf-related neurodevelopmental diseases", "original_object_type": "OTHER", "source_type": "literature"}}
+  sample_2: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:136141", "labels": ["LiteratureDisease"], "properties": {"name": "spinal muscular atrophy (SMA)", "node_id": "OTHER::spinal muscular atrophy (sma)", "original_object_type": "OTHER", "source_type": "literature"}}
+  sample_3: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:136142", "labels": ["LiteratureDisease"], "properties": {"name": "SMA diseases", "node_id": "OTHER::sma diseases", "original_object_type": "OTHER", "source_type": "literature"}}
+- miRNA: 435
+  properties: node_id, symbol, name, source_type, biotype, transcript_id, transcript_symbol
+  sample_1: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:219348", "labels": ["NonCodingRNA", "Transcript", "miRNA"], "properties": {"biotype": "miRNA", "name": "mirlet7a-3-201", "node_id": "TRANSCRIPT::ENSDART00000117708", "source_type": "network", "symbol": "mirlet7a-3-201", "transcript_id": "ENSDART00000117708", "transcript_symbol": "mirlet7a-3-201"}}
+  sample_2: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:219349", "labels": ["NonCodingRNA", "Transcript", "miRNA"], "properties": {"biotype": "miRNA", "name": "mir738-201", "node_id": "TRANSCRIPT::ENSDART00000190766", "source_type": "network", "symbol": "mir738-201", "transcript_id": "ENSDART00000190766", "transcript_symbol": "mir738-201"}}
+  sample_3: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:219357", "labels": ["NonCodingRNA", "Transcript", "miRNA"], "properties": {"biotype": "miRNA", "name": "dre-mir-430c-13-201", "node_id": "TRANSCRIPT::ENSDART00000190135", "source_type": "network", "symbol": "dre-mir-430c-13-201", "transcript_id": "ENSDART00000190135", "transcript_symbol": "dre-mir-430c-13-201"}}
+- Pathway: 195
+  properties: node_id, name, source_type, pathway_id
+  sample_1: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:286843", "labels": ["Pathway"], "properties": {"name": "Glycolysis / Gluconeogenesis - Danio rerio (zebrafish)", "node_id": "PATHWAY::dre00010", "pathway_id": "dre00010", "source_type": "network"}}
+  sample_2: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:286844", "labels": ["Pathway"], "properties": {"name": "Citrate cycle (TCA cycle) - Danio rerio (zebrafish)", "node_id": "PATHWAY::dre00020", "pathway_id": "dre00020", "source_type": "network"}}
+  sample_3: {"element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:286845", "labels": ["Pathway"], "properties": {"name": "Pentose phosphate pathway - Danio rerio (zebrafish)", "node_id": "PATHWAY::dre00030", "pathway_id": "dre00030", "source_type": "network"}}
+[inspect-neo4j-schema 20:55:08] 完成阶段: 节点类型与属性统计
+[inspect-neo4j-schema 20:55:08] 进入阶段: 关系类型、属性与连接模式统计
+[inspect-neo4j-schema 20:55:08] 开始查询: relationship_overview
+[inspect-neo4j-schema 20:55:12] 完成查询: relationship_overview，耗时 4.02s，返回 17 行
+
+=== 原始查询结果: relationship_overview ===
+params: {}
+rows:
+[
+  {
+    "property_keys": [
+      "source_type",
+      "source_resource",
+      "score"
+    ],
+    "relation_count": 336662,
+    "relation_type": "INTERACTS_WITH"
+  },
+  {
+    "property_keys": [
+      "source_type",
+      "source_resource"
+    ],
+    "relation_count": 105243,
+    "relation_type": "HAS_FUNCTION"
+  },
+  {
+    "property_keys": [
+      "source_type",
+      "fact_id",
+      "confidence_tier",
+      "evidence_count",
+      "pmid_count",
+      "evidence_texts",
+      "evidence_pmids",
+      "evidence_titles",
+      "evidence_chunk_ids"
+    ],
+    "relation_count": 62411,
+    "relation_type": "EXPRESSED_IN"
+  },
+  {
+    "property_keys": [
+      "source_type",
+      "source_resource"
+    ],
+    "relation_count": 59876,
+    "relation_type": "TRANSCRIBED_TO"
+  },
+  {
+    "property_keys": [
+      "source_type",
+      "source_resource"
+    ],
+    "relation_count": 46060,
+    "relation_type": "ENCODES"
+  },
+  {
+    "property_keys": [
+      "source_type",
+      "source_resource"
+    ],
+    "relation_count": 46060,
+    "relation_type": "TRANSLATES_TO"
+  },
+  {
+    "property_keys": [
+      "source_type",
+      "fact_id",
+      "confidence_tier",
+      "evidence_count",
+      "pmid_count",
+      "evidence_texts",
+      "evidence_pmids",
+      "evidence_titles",
+      "evidence_chunk_ids"
+    ],
+    "relation_count": 36350,
+    "relation_type": "MUTATION_CAUSES"
+  },
+  {
+    "property_keys": [
+      "source_type",
+      "fact_id",
+      "confidence_tier",
+      "evidence_count",
+      "pmid_count",
+      "evidence_texts",
+      "evidence_pmids",
+      "evidence_titles",
+      "evidence_chunk_ids"
+    ],
+    "relation_count": 25701,
+    "relation_type": "KNOCKDOWN_CAUSES"
+  },
+  {
+    "property_keys": [
+      "source_type",
+      "fact_id",
+      "confidence_tier",
+      "evidence_count",
+      "pmid_count",
+      "evidence_texts",
+      "evidence_pmids",
+      "evidence_titles",
+      "evidence_chunk_ids"
+    ],
+    "relation_count": 21339,
+    "relation_type": "REQUIRED_FOR"
+  },
+  {
+    "property_keys": [
+      "source_type",
+      "source_resource"
+    ],
+    "relation_count": 20200,
+    "relation_type": "PARTICIPATES_IN"
+  },
+  {
+    "property_keys": [
+      "source_type",
+      "fact_id",
+      "confidence_tier",
+      "evidence_count",
+      "pmid_count",
+      "evidence_texts",
+      "evidence_pmids",
+      "evidence_titles",
+      "evidence_chunk_ids"
+    ],
+    "relation_count": 18154,
+    "relation_type": "KNOCKOUT_CAUSES"
+  },
+  {
+    "property_keys": [
+      "source_type",
+      "fact_id",
+      "confidence_tier",
+      "evidence_count",
+      "pmid_count",
+      "evidence_texts",
+      "evidence_pmids",
+      "evidence_titles",
+      "evidence_chunk_ids"
+    ],
+    "relation_count": 15755,
+    "relation_type": "REGULATES"
+  },
+  {
+    "property_keys": [
+      "source_type",
+      "fact_id",
+      "confidence_tier",
+      "evidence_count",
+      "pmid_count",
+      "evidence_texts",
+      "evidence_pmids",
+      "evidence_titles",
+      "evidence_chunk_ids"
+    ],
+    "relation_count": 11919,
+    "relation_type": "ASSOCIATED_WITH"
+  },
+  {
+    "property_keys": [
+      "source_type",
+      "fact_id",
+      "confidence_tier",
+      "evidence_count",
+      "pmid_count",
+      "evidence_texts",
+      "evidence_pmids",
+      "evidence_titles",
+      "evidence_chunk_ids"
+    ],
+    "relation_count": 8260,
+    "relation_type": "OVEREXPRESSION_CAUSES"
+  },
+  {
+    "property_keys": [
+      "source_type",
+      "fact_id",
+      "confidence_tier",
+      "evidence_count",
+      "pmid_count",
+      "evidence_texts",
+      "evidence_pmids",
+      "evidence_titles",
+      "evidence_chunk_ids"
+    ],
+    "relation_count": 6859,
+    "relation_type": "AFFECTS_DEVELOPMENT_OF"
+  },
+  {
+    "property_keys": [
+      "source_type",
+      "fact_id",
+      "confidence_tier",
+      "evidence_count",
+      "pmid_count",
+      "evidence_texts",
+      "evidence_pmids",
+      "evidence_titles",
+      "evidence_chunk_ids"
+    ],
+    "relation_count": 5629,
+    "relation_type": "RESCUES"
+  },
+  {
+    "property_keys": [
+      "source_type",
+      "fact_id",
+      "confidence_tier",
+      "evidence_count",
+      "pmid_count",
+      "evidence_texts",
+      "evidence_pmids",
+      "evidence_titles",
+      "evidence_chunk_ids"
+    ],
+    "relation_count": 1993,
+    "relation_type": "MODEL_OF"
+  }
+]
+[inspect-neo4j-schema 20:55:12] 开始查询: relationship_schema
+[inspect-neo4j-schema 20:55:12] 完成查询: relationship_schema，耗时 0.63s，返回 20 行
+
+=== 原始查询结果: relationship_schema ===
+params: {}
+rows:
+[
+  {
+    "end_labels": [
+      "LiteratureProcess"
+    ],
+    "relation_count": 6859,
+    "relation_type": "AFFECTS_DEVELOPMENT_OF",
+    "start_labels": [
+      "LiteratureGene"
+    ]
+  },
+  {
+    "end_labels": [
+      "LiteraturePhenotype"
+    ],
+    "relation_count": 11919,
+    "relation_type": "ASSOCIATED_WITH",
+    "start_labels": [
+      "LiteratureGene"
+    ]
+  },
+  {
+    "end_labels": [
+      "Protein"
+    ],
+    "relation_count": 46060,
+    "relation_type": "ENCODES",
+    "start_labels": [
+      "Gene"
+    ]
+  },
+  {
+    "end_labels": [
+      "LiteratureAnatomy"
+    ],
+    "relation_count": 62411,
+    "relation_type": "EXPRESSED_IN",
+    "start_labels": [
+      "LiteratureGene"
+    ]
+  },
+  {
+    "end_labels": [
+      "GO_Term"
+    ],
+    "relation_count": 105243,
+    "relation_type": "HAS_FUNCTION",
+    "start_labels": [
+      "Gene"
+    ]
+  },
+  {
+    "end_labels": [
+      "Protein"
+    ],
+    "relation_count": 336662,
+    "relation_type": "INTERACTS_WITH",
+    "start_labels": [
+      "Protein"
+    ]
+  },
+  {
+    "end_labels": [
+      "LiteraturePhenotype"
+    ],
+    "relation_count": 25701,
+    "relation_type": "KNOCKDOWN_CAUSES",
+    "start_labels": [
+      "LiteratureGene"
+    ]
+  },
+  {
+    "end_labels": [
+      "LiteraturePhenotype"
+    ],
+    "relation_count": 18154,
+    "relation_type": "KNOCKOUT_CAUSES",
+    "start_labels": [
+      "LiteratureGene"
+    ]
+  },
+  {
+    "end_labels": [
+      "LiteratureDisease"
+    ],
+    "relation_count": 1993,
+    "relation_type": "MODEL_OF",
+    "start_labels": [
+      "LiteratureGene"
+    ]
+  },
+  {
+    "end_labels": [
+      "LiteraturePhenotype"
+    ],
+    "relation_count": 36350,
+    "relation_type": "MUTATION_CAUSES",
+    "start_labels": [
+      "LiteratureGene"
+    ]
+  },
+  {
+    "end_labels": [
+      "LiteraturePhenotype"
+    ],
+    "relation_count": 8260,
+    "relation_type": "OVEREXPRESSION_CAUSES",
+    "start_labels": [
+      "LiteratureGene"
+    ]
+  },
+  {
+    "end_labels": [
+      "Pathway"
+    ],
+    "relation_count": 20200,
+    "relation_type": "PARTICIPATES_IN",
+    "start_labels": [
+      "Gene"
+    ]
+  },
+  {
+    "end_labels": [
+      "LiteratureProcess"
+    ],
+    "relation_count": 15755,
+    "relation_type": "REGULATES",
+    "start_labels": [
+      "LiteratureGene"
+    ]
+  },
+  {
+    "end_labels": [
+      "LiteratureProcess"
+    ],
+    "relation_count": 21339,
+    "relation_type": "REQUIRED_FOR",
+    "start_labels": [
+      "LiteratureGene"
+    ]
+  },
+  {
+    "end_labels": [
+      "LiteraturePhenotype"
+    ],
+    "relation_count": 5516,
+    "relation_type": "RESCUES",
+    "start_labels": [
+      "LiteratureGene"
+    ]
+  },
+  {
+    "end_labels": [
+      "LiteratureDisease"
+    ],
+    "relation_count": 113,
+    "relation_type": "RESCUES",
+    "start_labels": [
+      "LiteratureGene"
+    ]
+  },
+  {
+    "end_labels": [
+      "Transcript"
+    ],
+    "relation_count": 51789,
+    "relation_type": "TRANSCRIBED_TO",
+    "start_labels": [
+      "Gene"
+    ]
+  },
+  {
+    "end_labels": [
+      "NonCodingRNA",
+      "Transcript"
+    ],
+    "relation_count": 7652,
+    "relation_type": "TRANSCRIBED_TO",
+    "start_labels": [
+      "Gene"
+    ]
+  },
+  {
+    "end_labels": [
+      "NonCodingRNA",
+      "Transcript",
+      "miRNA"
+    ],
+    "relation_count": 435,
+    "relation_type": "TRANSCRIBED_TO",
+    "start_labels": [
+      "Gene"
+    ]
+  },
+  {
+    "end_labels": [
+      "Protein"
+    ],
+    "relation_count": 46060,
+    "relation_type": "TRANSLATES_TO",
+    "start_labels": [
+      "Transcript"
+    ]
+  }
+]
+[inspect-neo4j-schema 20:55:12] 开始查询: relationship_samples
+[inspect-neo4j-schema 20:55:18] 完成查询: relationship_samples，耗时 5.78s，返回 17 行
+
+=== 原始查询结果: relationship_samples ===
+params: {"sample_limit": 3}
+rows:
+[
+  {
+    "relation_type": "AFFECTS_DEVELOPMENT_OF",
+    "sample_relationships": [
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:7",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:84875",
+        "end_labels": [
+          "LiteratureProcess"
+        ],
+        "properties": {
+          "confidence_tier": "medium",
+          "evidence_chunk_ids": [
+            "22996643.nxml_chunk_0044"
+          ],
+          "evidence_count": 1,
+          "evidence_pmids": [
+            "22996643"
+          ],
+          "evidence_texts": [
+            "both atl1 and pnpla6 genes affect BMP signaling"
+          ],
+          "evidence_titles": [
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."
+          ],
+          "fact_id": "E000046783",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:8",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:85912",
+        "end_labels": [
+          "LiteratureProcess"
+        ],
+        "properties": {
+          "confidence_tier": "medium",
+          "evidence_chunk_ids": [
+            "22996643.nxml_chunk_0036"
+          ],
+          "evidence_count": 1,
+          "evidence_pmids": [
+            "22996643"
+          ],
+          "evidence_texts": [
+            "our in vivo studies revealed several new functions for pnpla6 in motor neuron development, AP axis development and eye development"
+          ],
+          "evidence_titles": [
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."
+          ],
+          "fact_id": "E000046776",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:9",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:89753",
+        "end_labels": [
+          "LiteratureProcess"
+        ],
+        "properties": {
+          "confidence_tier": "medium",
+          "evidence_chunk_ids": [
+            "22996643.pdf_chunk_0031"
+          ],
+          "evidence_count": 1,
+          "evidence_pmids": [
+            "22996643"
+          ],
+          "evidence_texts": [
+            "motor neurons from pnpla6morphants (H) exhibit aberrant truncation and branching compared with control (E)"
+          ],
+          "evidence_titles": [
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."
+          ],
+          "fact_id": "E000002195",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      }
+    ]
+  },
+  {
+    "relation_type": "ASSOCIATED_WITH",
+    "sample_relationships": [
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:5",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:10661",
+        "end_labels": [
+          "LiteraturePhenotype"
+        ],
+        "properties": {
+          "confidence_tier": "low_weak_relation",
+          "evidence_chunk_ids": [
+            "22996643.nxml_chunk_0079"
+          ],
+          "evidence_count": 1,
+          "evidence_pmids": [
+            "22996643"
+          ],
+          "evidence_texts": [
+            "curved body axis of pnpla6 morphants"
+          ],
+          "evidence_titles": [
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."
+          ],
+          "fact_id": "E000046788",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:6",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:19295",
+        "end_labels": [
+          "LiteraturePhenotype"
+        ],
+        "properties": {
+          "confidence_tier": "low_weak_relation",
+          "evidence_chunk_ids": [
+            "22996643.nxml_chunk_0033"
+          ],
+          "evidence_count": 1,
+          "evidence_pmids": [
+            "22996643"
+          ],
+          "evidence_texts": [
+            "Upregulation of BMP signaling in pnpla6 MO morphants."
+          ],
+          "evidence_titles": [
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."
+          ],
+          "fact_id": "E000046771",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:238",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:16960",
+        "end_labels": [
+          "LiteraturePhenotype"
+        ],
+        "properties": {
+          "confidence_tier": "low_weak_relation",
+          "evidence_chunk_ids": [
+            "23897888.pdf_chunk_0034"
+          ],
+          "evidence_count": 1,
+          "evidence_pmids": [
+            "23897888"
+          ],
+          "evidence_texts": [
+            "Injection of MOspast resulted in a significant decrease in larval mobility, occasionally associated with a curved tail phenotype"
+          ],
+          "evidence_titles": [
+            "An ESCRT-spastin interaction promotes fission of recycling tubules from the endosome."
+          ],
+          "fact_id": "E000002965",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:258",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      }
+    ]
+  },
+  {
+    "relation_type": "ENCODES",
+    "sample_relationships": [
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:212097",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:184280",
+        "end_labels": [
+          "Protein"
+        ],
+        "properties": {
+          "source_resource": "network_integrated",
+          "source_type": "network"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:137984",
+        "start_labels": [
+          "Gene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:212107",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:209044",
+        "end_labels": [
+          "Protein"
+        ],
+        "properties": {
+          "source_resource": "network_integrated",
+          "source_type": "network"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:137985",
+        "start_labels": [
+          "Gene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:212108",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:209045",
+        "end_labels": [
+          "Protein"
+        ],
+        "properties": {
+          "source_resource": "network_integrated",
+          "source_type": "network"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:137985",
+        "start_labels": [
+          "Gene"
+        ]
+      }
+    ]
+  },
+  {
+    "relation_type": "EXPRESSED_IN",
+    "sample_relationships": [
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:0",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:113814",
+        "end_labels": [
+          "LiteratureAnatomy"
+        ],
+        "properties": {
+          "confidence_tier": "high_replicated",
+          "evidence_chunk_ids": [
+            "22996643.nxml_chunk_0003",
+            "22996643.nxml_chunk_0057"
+          ],
+          "evidence_count": 2,
+          "evidence_pmids": [
+            "22996643",
+            "22996643"
+          ],
+          "evidence_texts": [
+            "PNPLA6, a conservative protein found in many species ranging from yeast to mammals (Chang et al., 2008; Kaur et al., 2006; Kretzschmar et al., 1997; Zaccheo et al., 2004), is abundantly expressed in the central nervous system and peripheral nerves (Johnson, 1982; Lush et al., 1998).",
+            "PNPLA6 ... is abundantly expressed in the central nervous system and peripheral nerves"
+          ],
+          "evidence_titles": [
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.",
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."
+          ],
+          "fact_id": "E000046763",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:1",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:116348",
+        "end_labels": [
+          "LiteratureAnatomy"
+        ],
+        "properties": {
+          "confidence_tier": "high_single",
+          "evidence_chunk_ids": [
+            "22996643.nxml_chunk_0057"
+          ],
+          "evidence_count": 1,
+          "evidence_pmids": [
+            "22996643"
+          ],
+          "evidence_texts": [
+            "PNPLA6 ... is abundantly expressed in the central nervous system and peripheral nerves"
+          ],
+          "evidence_titles": [
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."
+          ],
+          "fact_id": "E000046785",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:119",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:112653",
+        "end_labels": [
+          "LiteratureAnatomy"
+        ],
+        "properties": {
+          "confidence_tier": "high_replicated",
+          "evidence_chunk_ids": [
+            "39334479.pdf_chunk_0026",
+            "39334479.nxml_chunk_0028",
+            "39334479.nxml_chunk_0087",
+            "39334479.nxml_chunk_0107"
+          ],
+          "evidence_count": 4,
+          "evidence_pmids": [
+            "39334479",
+            "39334479",
+            "39334479",
+            "39334479"
+          ],
+          "evidence_texts": [
+            "spast transcript was widely expressed before 12 h post- fertilization (hpf) but gradually became confined to the central nervous system, including the eye, brain, and trunk",
+            "spast transcript was widely expressed before 12 hpf but gradually became confined to the central nervous system, including the eye, brain, and trunk",
+            "spast transcript was widely expressed before 12 hpf but gradually became confined to the central nervous system, including the eye",
+            "the spast transcript was widely expressed before 12 h postfertilization (hpf) but gradually became confined to the central nervous system, including the eye, brain, and trunk"
+          ],
+          "evidence_titles": [
+            "Spastin accumulation and motor neuron defects caused by a novel SPAST splice site mutation.",
+            "Spastin accumulation and motor neuron defects caused by a novel SPAST splice site mutation.",
+            "Spastin accumulation and motor neuron defects caused by a novel SPAST splice site mutation.",
+            "Spastin accumulation and motor neuron defects caused by a novel SPAST splice site mutation."
+          ],
+          "fact_id": "E000017466",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:258",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      }
+    ]
+  },
+  {
+    "relation_type": "HAS_FUNCTION",
+    "sample_relationships": [
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:212098",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:277861",
+        "end_labels": [
+          "GO_Term"
+        ],
+        "properties": {
+          "source_resource": "GO",
+          "source_type": "network"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:137984",
+        "start_labels": [
+          "Gene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:212099",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:279758",
+        "end_labels": [
+          "GO_Term"
+        ],
+        "properties": {
+          "source_resource": "GO",
+          "source_type": "network"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:137984",
+        "start_labels": [
+          "Gene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:212100",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:281510",
+        "end_labels": [
+          "GO_Term"
+        ],
+        "properties": {
+          "source_resource": "GO",
+          "source_type": "network"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:137984",
+        "start_labels": [
+          "Gene"
+        ]
+      }
+    ]
+  },
+  {
+    "relation_type": "INTERACTS_WITH",
+    "sample_relationships": [
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:430806",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:173098",
+        "end_labels": [
+          "Protein"
+        ],
+        "properties": {
+          "score": 756.0,
+          "source_resource": "network_integrated",
+          "source_type": "network"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:170624",
+        "start_labels": [
+          "Protein"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:430807",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:174520",
+        "end_labels": [
+          "Protein"
+        ],
+        "properties": {
+          "score": 788.0,
+          "source_resource": "network_integrated",
+          "source_type": "network"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:170624",
+        "start_labels": [
+          "Protein"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:430808",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:175900",
+        "end_labels": [
+          "Protein"
+        ],
+        "properties": {
+          "score": 923.0,
+          "source_resource": "network_integrated",
+          "source_type": "network"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:170624",
+        "start_labels": [
+          "Protein"
+        ]
+      }
+    ]
+  },
+  {
+    "relation_type": "KNOCKDOWN_CAUSES",
+    "sample_relationships": [
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:15",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:8315",
+        "end_labels": [
+          "LiteraturePhenotype"
+        ],
+        "properties": {
+          "confidence_tier": "high_single",
+          "evidence_chunk_ids": [
+            "22996643.pdf_chunk_0017"
+          ],
+          "evidence_count": 1,
+          "evidence_pmids": [
+            "22996643"
+          ],
+          "evidence_texts": [
+            "more apoptotic cells in pnpla6morphants than in control animals"
+          ],
+          "evidence_titles": [
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."
+          ],
+          "fact_id": "E000002173",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:16",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:8359",
+        "end_labels": [
+          "LiteraturePhenotype"
+        ],
+        "properties": {
+          "confidence_tier": "high_replicated",
+          "evidence_chunk_ids": [
+            "22996643.pdf_chunk_0027",
+            "22996643.nxml_chunk_0115"
+          ],
+          "evidence_count": 2,
+          "evidence_pmids": [
+            "22996643",
+            "22996643"
+          ],
+          "evidence_texts": [
+            "developmental abnormalities including curly tail, short AP axis and small eyes",
+            "Decreased pnpla6 activity in embryonic zebrafish resulted in developmental abnormalities including curly tail, short AP axis and small eyes."
+          ],
+          "evidence_titles": [
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.",
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."
+          ],
+          "fact_id": "E000002188",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:17",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:8447",
+        "end_labels": [
+          "LiteraturePhenotype"
+        ],
+        "properties": {
+          "confidence_tier": "high_single",
+          "evidence_chunk_ids": [
+            "22996643.nxml_chunk_0023"
+          ],
+          "evidence_count": 1,
+          "evidence_pmids": [
+            "22996643"
+          ],
+          "evidence_texts": [
+            "there were more apoptotic cells in pnpla6 morphants than in control animals"
+          ],
+          "evidence_titles": [
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."
+          ],
+          "fact_id": "E000046770",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      }
+    ]
+  },
+  {
+    "relation_type": "KNOCKOUT_CAUSES",
+    "sample_relationships": [
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:209",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:13057",
+        "end_labels": [
+          "LiteraturePhenotype"
+        ],
+        "properties": {
+          "confidence_tier": "high_single",
+          "evidence_chunk_ids": [
+            "32315314.nxml_chunk_0137"
+          ],
+          "evidence_count": 1,
+          "evidence_pmids": [
+            "32315314"
+          ],
+          "evidence_texts": [
+            "lack of Spastin reduced size, weight and BMI in 3 months old KO fish compared with wild-type littermates"
+          ],
+          "evidence_titles": [
+            "Spastin mutations impair coordination between lipid droplet dispersion and reticulum."
+          ],
+          "fact_id": "E000133233",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:258",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:210",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:19317",
+        "end_labels": [
+          "LiteraturePhenotype"
+        ],
+        "properties": {
+          "confidence_tier": "high_replicated",
+          "evidence_chunk_ids": [
+            "23897888.pdf_chunk_0009",
+            "23897888.nxml_chunk_0091"
+          ],
+          "evidence_count": 2,
+          "evidence_pmids": [
+            "23897888",
+            "23897888"
+          ],
+          "evidence_texts": [
+            "cells lacking spastin have increased et al., 2011). The ESCRT-III complex carries out the final mem- tubulation of early endosomal compartments",
+            "cells lacking spastin have increased tubulation of early endosomal compartments"
+          ],
+          "evidence_titles": [
+            "An ESCRT-spastin interaction promotes fission of recycling tubules from the endosome.",
+            "An ESCRT-spastin interaction promotes fission of recycling tubules from the endosome."
+          ],
+          "fact_id": "E000002955",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:258",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:211",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:19318",
+        "end_labels": [
+          "LiteraturePhenotype"
+        ],
+        "properties": {
+          "confidence_tier": "high_replicated",
+          "evidence_chunk_ids": [
+            "23897888.pdf_chunk_0009",
+            "23897888.nxml_chunk_0091"
+          ],
+          "evidence_count": 2,
+          "evidence_pmids": [
+            "23897888",
+            "23897888"
+          ],
+          "evidence_texts": [
+            "cells lacking spastin have increased et al., 2011). The ESCRT-III complex carries out the final mem- tubulation of early endosomal compartments and defective endo- somal sorting of recycling cargo",
+            "cells lacking spastin have ... defective endosomal sorting of recycling cargo through these compartments and away from degradation"
+          ],
+          "evidence_titles": [
+            "An ESCRT-spastin interaction promotes fission of recycling tubules from the endosome.",
+            "An ESCRT-spastin interaction promotes fission of recycling tubules from the endosome."
+          ],
+          "fact_id": "E000002956",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:258",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      }
+    ]
+  },
+  {
+    "relation_type": "MODEL_OF",
+    "sample_relationships": [
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:12",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:136423",
+        "end_labels": [
+          "LiteratureDisease"
+        ],
+        "properties": {
+          "confidence_tier": "medium",
+          "evidence_chunk_ids": [
+            "22996643.pdf_chunk_0026",
+            "22996643.pdf_chunk_0039",
+            "22996643.nxml_chunk_0045",
+            "22996643.nxml_chunk_0125"
+          ],
+          "evidence_count": 4,
+          "evidence_pmids": [
+            "22996643",
+            "22996643",
+            "22996643",
+            "22996643"
+          ],
+          "evidence_texts": [
+            "Here, we describe a vertebrate model of pnpla6 insufficiency.",
+            "This zebrafish model offers the Tools (Philomath, OR). One translation blocking morpholino opportunity to study the irregularities in BMP signaling or in other against the ATG-containing sequence (+1 to +25) was designed pathways during the pathogenesis of HSP.",
+            "we have described a zebrafish model of neural dysfunction as a result of the knockdown of the pnpla6 gene, which is responsible for HSP in humans",
+            "we have described a zebrafish model of neural dysfunction as a result of the knockdown of the pnpla6 gene, which is responsible for HSP in humans."
+          ],
+          "evidence_titles": [
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.",
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.",
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.",
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."
+          ],
+          "fact_id": "E000002186",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:13",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:136424",
+        "end_labels": [
+          "LiteratureDisease"
+        ],
+        "properties": {
+          "confidence_tier": "medium",
+          "evidence_chunk_ids": [
+            "22996643.pdf_chunk_0038"
+          ],
+          "evidence_count": 1,
+          "evidence_pmids": [
+            "22996643"
+          ],
+          "evidence_texts": [
+            "we have described a zebrafish model of neural phenotype dysfunction as a result of the knockdown of the pnpla6gene"
+          ],
+          "evidence_titles": [
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."
+          ],
+          "fact_id": "E000002200",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:14",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:136425",
+        "end_labels": [
+          "LiteratureDisease"
+        ],
+        "properties": {
+          "confidence_tier": "medium",
+          "evidence_chunk_ids": [
+            "22996643.nxml_chunk_0035"
+          ],
+          "evidence_count": 1,
+          "evidence_pmids": [
+            "22996643"
+          ],
+          "evidence_texts": [
+            "Here, we describe a vertebrate model of pnpla6 insufficiency."
+          ],
+          "evidence_titles": [
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."
+          ],
+          "fact_id": "E000046774",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      }
+    ]
+  },
+  {
+    "relation_type": "MUTATION_CAUSES",
+    "sample_relationships": [
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:2",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:19288",
+        "end_labels": [
+          "LiteraturePhenotype"
+        ],
+        "properties": {
+          "confidence_tier": "high_single",
+          "evidence_chunk_ids": [
+            "22996643.pdf_chunk_0036"
+          ],
+          "evidence_count": 1,
+          "evidence_pmids": [
+            "22996643"
+          ],
+          "evidence_texts": [
+            "deletion of PNPLA6 results in disruption of ER and aberrant or other forms of impaired tail development"
+          ],
+          "evidence_titles": [
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."
+          ],
+          "fact_id": "E000002197",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:131",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:8388",
+        "end_labels": [
+          "LiteraturePhenotype"
+        ],
+        "properties": {
+          "confidence_tier": "high_single",
+          "evidence_chunk_ids": [
+            "23897888.pdf_chunk_0045"
+          ],
+          "evidence_count": 1,
+          "evidence_pmids": [
+            "23897888"
+          ],
+          "evidence_texts": [
+            "spastin M1 spastin, rabbit polyclonal anti-M6PR was raised to GST fused to a por- mutations are splice site, nonsense, or frameshift mutations that result in loss of function"
+          ],
+          "evidence_titles": [
+            "An ESCRT-spastin interaction promotes fission of recycling tubules from the endosome."
+          ],
+          "fact_id": "E000002976",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:258",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:132",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:8823",
+        "end_labels": [
+          "LiteraturePhenotype"
+        ],
+        "properties": {
+          "confidence_tier": "high_replicated",
+          "evidence_chunk_ids": [
+            "30082270.nxml_chunk_0043",
+            "30082270.nxml_chunk_0145"
+          ],
+          "evidence_count": 2,
+          "evidence_pmids": [
+            "30082270",
+            "30082270"
+          ],
+          "evidence_texts": [
+            "The vast majority of spC68X/C68X homozygous mutants appeared smaller than their control siblings",
+            "Some mutant larvae are smaller than their control siblings."
+          ],
+          "evidence_titles": [
+            "BMP- and neuropilin 1-mediated motor axon navigation relies on spastin alternative translation.",
+            "BMP- and neuropilin 1-mediated motor axon navigation relies on spastin alternative translation."
+          ],
+          "fact_id": "E000107256",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:258",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      }
+    ]
+  },
+  {
+    "relation_type": "OVEREXPRESSION_CAUSES",
+    "sample_relationships": [
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:110",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:19344",
+        "end_labels": [
+          "LiteraturePhenotype"
+        ],
+        "properties": {
+          "confidence_tier": "medium",
+          "evidence_chunk_ids": [
+            "30082270.nxml_chunk_0035"
+          ],
+          "evidence_count": 1,
+          "evidence_pmids": [
+            "30082270"
+          ],
+          "evidence_texts": [
+            "the overexpression of human M87 rescued the morphological, locomotion and sMN defects of ATG2 morphants"
+          ],
+          "evidence_titles": [
+            "BMP- and neuropilin 1-mediated motor axon navigation relies on spastin alternative translation."
+          ],
+          "fact_id": "E000107255",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:258",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:111",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:19375",
+        "end_labels": [
+          "LiteraturePhenotype"
+        ],
+        "properties": {
+          "confidence_tier": "medium",
+          "evidence_chunk_ids": [
+            "32315314.nxml_chunk_0033"
+          ],
+          "evidence_count": 1,
+          "evidence_pmids": [
+            "32315314"
+          ],
+          "evidence_texts": [
+            "Overexpression of wild-type Spastin M1 (red) triggers the retraction of ER leading to the accumulation of bigger LDs close to the nucleus."
+          ],
+          "evidence_titles": [
+            "Spastin mutations impair coordination between lipid droplet dispersion and reticulum."
+          ],
+          "fact_id": "E000133202",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:258",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:112",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:19377",
+        "end_labels": [
+          "LiteraturePhenotype"
+        ],
+        "properties": {
+          "confidence_tier": "medium",
+          "evidence_chunk_ids": [
+            "32315314.nxml_chunk_0034"
+          ],
+          "evidence_count": 1,
+          "evidence_pmids": [
+            "32315314"
+          ],
+          "evidence_texts": [
+            "Spastin long isoforms triggered a redistribution of LDs that accumulated around the nucleus"
+          ],
+          "evidence_titles": [
+            "Spastin mutations impair coordination between lipid droplet dispersion and reticulum."
+          ],
+          "fact_id": "E000133204",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:258",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      }
+    ]
+  },
+  {
+    "relation_type": "PARTICIPATES_IN",
+    "sample_relationships": [
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:212115",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:286859",
+        "end_labels": [
+          "Pathway"
+        ],
+        "properties": {
+          "source_resource": "Pathway",
+          "source_type": "network"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:137985",
+        "start_labels": [
+          "Gene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:212116",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:286930",
+        "end_labels": [
+          "Pathway"
+        ],
+        "properties": {
+          "source_resource": "Pathway",
+          "source_type": "network"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:137985",
+        "start_labels": [
+          "Gene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:213019",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:287001",
+        "end_labels": [
+          "Pathway"
+        ],
+        "properties": {
+          "source_resource": "Pathway",
+          "source_type": "network"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:138051",
+        "start_labels": [
+          "Gene"
+        ]
+      }
+    ]
+  },
+  {
+    "relation_type": "REGULATES",
+    "sample_relationships": [
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:3",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:84875",
+        "end_labels": [
+          "LiteratureProcess"
+        ],
+        "properties": {
+          "confidence_tier": "medium_weak_relation_replicated",
+          "evidence_chunk_ids": [
+            "22996643.pdf_chunk_0001",
+            "22996643.pdf_chunk_0010",
+            "22996643.nxml_chunk_0043",
+            "22996643.nxml_chunk_0087"
+          ],
+          "evidence_count": 4,
+          "evidence_pmids": [
+            "22996643",
+            "22996643",
+            "22996643",
+            "22996643"
+          ],
+          "evidence_texts": [
+            "Our results also revealed the involvement of BMP signaling in pnpla6 knockdown phenotypes",
+            "through its ability to inhibit the BMP signaling pathway",
+            "pnpla6 is an inhibitor of BMP signaling",
+            "Upregulation of BMP signaling in pnpla6 MO morphants"
+          ],
+          "evidence_titles": [
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.",
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.",
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.",
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."
+          ],
+          "fact_id": "E000002149",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:4",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:89754",
+        "end_labels": [
+          "LiteratureProcess"
+        ],
+        "properties": {
+          "confidence_tier": "medium_weak_relation_replicated",
+          "evidence_chunk_ids": [
+            "22996643.nxml_chunk_0007",
+            "22996643.nxml_chunk_0061"
+          ],
+          "evidence_count": 2,
+          "evidence_pmids": [
+            "22996643",
+            "22996643"
+          ],
+          "evidence_texts": [
+            "at least in part through its ability to inhibit the BMP signaling pathway",
+            "through its ability to inhibit the BMP signaling pathway"
+          ],
+          "evidence_titles": [
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.",
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."
+          ],
+          "fact_id": "E000046765",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:99",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:84875",
+        "end_labels": [
+          "LiteratureProcess"
+        ],
+        "properties": {
+          "confidence_tier": "low_weak_relation",
+          "evidence_chunk_ids": [
+            "31920481.nxml_chunk_0024"
+          ],
+          "evidence_count": 1,
+          "evidence_pmids": [
+            "31920481"
+          ],
+          "evidence_texts": [
+            "Mao et al. (2015) discovered that slc33a1 knockdown led to motor axonopathy through upregulation of BMP signaling, a pathway that regulates axonal growth, guidance and differentiation."
+          ],
+          "evidence_titles": [
+            "Swimming in Deep Water: Zebrafish Modeling of Complicated Forms of Hereditary Spastic Paraplegia and Spastic Ataxia."
+          ],
+          "fact_id": "E000128719",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:257",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      }
+    ]
+  },
+  {
+    "relation_type": "REQUIRED_FOR",
+    "sample_relationships": [
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:85",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:85912",
+        "end_labels": [
+          "LiteratureProcess"
+        ],
+        "properties": {
+          "confidence_tier": "high_single",
+          "evidence_chunk_ids": [
+            "22996643.nxml_chunk_0116"
+          ],
+          "evidence_count": 1,
+          "evidence_pmids": [
+            "22996643"
+          ],
+          "evidence_texts": [
+            "our in vivo studies revealed several new functions for pnpla6 in motor neuron development, AP axis development and eye development"
+          ],
+          "evidence_titles": [
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."
+          ],
+          "fact_id": "E000046794",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:86",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:85916",
+        "end_labels": [
+          "LiteratureProcess"
+        ],
+        "properties": {
+          "confidence_tier": "high_replicated",
+          "evidence_chunk_ids": [
+            "22996643.nxml_chunk_0040",
+            "22996643.nxml_chunk_0120"
+          ],
+          "evidence_count": 2,
+          "evidence_pmids": [
+            "22996643",
+            "22996643"
+          ],
+          "evidence_texts": [
+            "We constructed three mutant pnpla6 vectors (with D960A, S966A and D1086A point mutations) to test whether the esterase activity of PNPLA6 is required for its function in neural development.",
+            "the esterase activity of PNPLA6 is required for its function in neural development"
+          ],
+          "evidence_titles": [
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.",
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."
+          ],
+          "fact_id": "E000046778",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:87",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:89142",
+        "end_labels": [
+          "LiteratureProcess"
+        ],
+        "properties": {
+          "confidence_tier": "high_replicated",
+          "evidence_chunk_ids": [
+            "22996643.pdf_chunk_0001",
+            "22996643.pdf_chunk_0010",
+            "22996643.nxml_chunk_0007",
+            "22996643.nxml_chunk_0036",
+            "22996643.nxml_chunk_0061"
+          ],
+          "evidence_count": 5,
+          "evidence_pmids": [
+            "22996643",
+            "22996643",
+            "22996643",
+            "22996643",
+            "22996643"
+          ],
+          "evidence_texts": [
+            "these results demonstrate an important role of PNPLA6 in motor neuron development",
+            "reveal crucial functions for pnpla6in zebrafish motor neuron",
+            "These results reveal crucial functions for pnpla6 in zebrafish motor neuron development",
+            "pnpla6 morphants showed prominent motor neuron loss and defects of motor neuron axon outgrowth, including abnormal branching and truncation",
+            "crucial functions for pnpla6 in zebrafish motor neuron development"
+          ],
+          "evidence_titles": [
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.",
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.",
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.",
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.",
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."
+          ],
+          "fact_id": "E000002148",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      }
+    ]
+  },
+  {
+    "relation_type": "RESCUES",
+    "sample_relationships": [
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:78",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:19256",
+        "end_labels": [
+          "LiteraturePhenotype"
+        ],
+        "properties": {
+          "confidence_tier": "medium",
+          "evidence_chunk_ids": [
+            "22996643.pdf_chunk_0000"
+          ],
+          "evidence_count": 1,
+          "evidence_pmids": [
+            "22996643"
+          ],
+          "evidence_texts": [
+            "The phenotypes in pnpla6 knockdown morphants were rescued by the introduction of wild-type"
+          ],
+          "evidence_titles": [
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."
+          ],
+          "fact_id": "E000002147",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:79",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:19278",
+        "end_labels": [
+          "LiteraturePhenotype"
+        ],
+        "properties": {
+          "confidence_tier": "medium",
+          "evidence_chunk_ids": [
+            "22996643.pdf_chunk_0020",
+            "22996643.nxml_chunk_0016"
+          ],
+          "evidence_count": 2,
+          "evidence_pmids": [
+            "22996643",
+            "22996643"
+          ],
+          "evidence_texts": [
+            "The abnormal phenotype caused by pnpla6 knockdown can be rescued by co-injection of human PNPLA6 mRNA",
+            "The abnormal phenotype caused by pnpla6 knockdown can be rescued by co-injection of human PNPLA6 mRNA"
+          ],
+          "evidence_titles": [
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.",
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."
+          ],
+          "fact_id": "E000002181",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:80",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:19287",
+        "end_labels": [
+          "LiteraturePhenotype"
+        ],
+        "properties": {
+          "confidence_tier": "medium",
+          "evidence_chunk_ids": [
+            "22996643.pdf_chunk_0030"
+          ],
+          "evidence_count": 1,
+          "evidence_pmids": [
+            "22996643"
+          ],
+          "evidence_texts": [
+            "human wild-type mRNA together with the pnpla6MO significantly rescued all the abnormalities in pnpla6 morphants"
+          ],
+          "evidence_titles": [
+            "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."
+          ],
+          "fact_id": "E000002194",
+          "pmid_count": 1,
+          "source_type": "literature"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256",
+        "start_labels": [
+          "LiteratureGene"
+        ]
+      }
+    ]
+  },
+  {
+    "relation_type": "TRANSCRIBED_TO",
+    "sample_relationships": [
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:212106",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:234900",
+        "end_labels": [
+          "Transcript"
+        ],
+        "properties": {
+          "source_resource": "network_integrated",
+          "source_type": "network"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:137984",
+        "start_labels": [
+          "Gene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:212117",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:266820",
+        "end_labels": [
+          "Transcript"
+        ],
+        "properties": {
+          "source_resource": "network_integrated",
+          "source_type": "network"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:137985",
+        "start_labels": [
+          "Gene"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:212118",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:266821",
+        "end_labels": [
+          "Transcript"
+        ],
+        "properties": {
+          "source_resource": "network_integrated",
+          "source_type": "network"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:137985",
+        "start_labels": [
+          "Gene"
+        ]
+      }
+    ]
+  },
+  {
+    "relation_type": "TRANSLATES_TO",
+    "sample_relationships": [
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:777537",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:170309",
+        "end_labels": [
+          "Protein"
+        ],
+        "properties": {
+          "source_resource": "network_integrated",
+          "source_type": "network"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:216387",
+        "start_labels": [
+          "Transcript"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:777538",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:170310",
+        "end_labels": [
+          "Protein"
+        ],
+        "properties": {
+          "source_resource": "network_integrated",
+          "source_type": "network"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:216394",
+        "start_labels": [
+          "Transcript"
+        ]
+      },
+      {
+        "element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:777539",
+        "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:170311",
+        "end_labels": [
+          "Protein"
+        ],
+        "properties": {
+          "source_resource": "network_integrated",
+          "source_type": "network"
+        },
+        "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:216395",
+        "start_labels": [
+          "Transcript"
+        ]
+      }
+    ]
+  }
+]
+
+=== 关系类型、属性与连接模式 ===
+- INTERACTS_WITH: 336662
+  properties: source_type, source_resource, score
+  pattern: ['Protein'] -[INTERACTS_WITH]-> ['Protein'] (336662)
+  sample_1: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:430806", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:173098", "end_labels": ["Protein"], "properties": {"score": 756.0, "source_resource": "network_integrated", "source_type": "network"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:170624", "start_labels": ["Protein"]}
+  sample_2: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:430807", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:174520", "end_labels": ["Protein"], "properties": {"score": 788.0, "source_resource": "network_integrated", "source_type": "network"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:170624", "start_labels": ["Protein"]}
+  sample_3: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:430808", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:175900", "end_labels": ["Protein"], "properties": {"score": 923.0, "source_resource": "network_integrated", "source_type": "network"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:170624", "start_labels": ["Protein"]}
+- HAS_FUNCTION: 105243
+  properties: source_type, source_resource
+  pattern: ['Gene'] -[HAS_FUNCTION]-> ['GO_Term'] (105243)
+  sample_1: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:212098", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:277861", "end_labels": ["GO_Term"], "properties": {"source_resource": "GO", "source_type": "network"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:137984", "start_labels": ["Gene"]}
+  sample_2: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:212099", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:279758", "end_labels": ["GO_Term"], "properties": {"source_resource": "GO", "source_type": "network"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:137984", "start_labels": ["Gene"]}
+  sample_3: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:212100", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:281510", "end_labels": ["GO_Term"], "properties": {"source_resource": "GO", "source_type": "network"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:137984", "start_labels": ["Gene"]}
+- EXPRESSED_IN: 62411
+  properties: source_type, fact_id, confidence_tier, evidence_count, pmid_count, evidence_texts, evidence_pmids, evidence_titles, evidence_chunk_ids
+  pattern: ['LiteratureGene'] -[EXPRESSED_IN]-> ['LiteratureAnatomy'] (62411)
+  sample_1: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:0", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:113814", "end_labels": ["LiteratureAnatomy"], "properties": {"confidence_tier": "high_replicated", "evidence_chunk_ids": ["22996643.nxml_chunk_0003", "22996643.nxml_chunk_0057"], "evidence_count": 2, "evidence_pmids": ["22996643", "22996643"], "evidence_texts": ["PNPLA6, a conservative protein found in many species ranging from yeast to mammals (Chang et al., 2008; Kaur et al., 2006; Kretzschmar et al., 1997; Zaccheo ...", "PNPLA6 ... is abundantly expressed in the central nervous system and peripheral nerves"], "evidence_titles": ["Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.", "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."], "fact_id": "E000046763", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256", "start_labels": ["LiteratureGene"]}
+  sample_2: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:1", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:116348", "end_labels": ["LiteratureAnatomy"], "properties": {"confidence_tier": "high_single", "evidence_chunk_ids": ["22996643.nxml_chunk_0057"], "evidence_count": 1, "evidence_pmids": ["22996643"], "evidence_texts": ["PNPLA6 ... is abundantly expressed in the central nervous system and peripheral nerves"], "evidence_titles": ["Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."], "fact_id": "E000046785", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256", "start_labels": ["LiteratureGene"]}
+  sample_3: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:119", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:112653", "end_labels": ["LiteratureAnatomy"], "properties": {"confidence_tier": "high_replicated", "evidence_chunk_ids": ["39334479.pdf_chunk_0026", "39334479.nxml_chunk_0028", "39334479.nxml_chunk_0087", "39334479.nxml_chunk_0107"], "evidence_count": 4, "evidence_pmids": ["39334479", "39334479", "39334479", "39334479"], "evidence_texts": ["spast transcript was widely expressed before 12 h post- fertilization (hpf) but gradually became confined to the central nervous system, including the eye, b...", "spast transcript was widely expressed before 12 hpf but gradually became confined to the central nervous system, including the eye, brain, and trunk", "spast transcript was widely expressed before 12 hpf but gradually became confined to the central nervous system, including the eye", "the spast transcript was widely expressed before 12 h postfertilization (hpf) but gradually became confined to the central nervous system, including the eye,..."], "evidence_titles": ["Spastin accumulation and motor neuron defects caused by a novel SPAST splice site mutation.", "Spastin accumulation and motor neuron defects caused by a novel SPAST splice site mutation.", "Spastin accumulation and motor neuron defects caused by a novel SPAST splice site mutation.", "Spastin accumulation and motor neuron defects caused by a novel SPAST splice site mutation."], "fact_id": "E000017466", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:258", "start_labels": ["LiteratureGene"]}
+- TRANSCRIBED_TO: 59876
+  properties: source_type, source_resource
+  pattern: ['Gene'] -[TRANSCRIBED_TO]-> ['Transcript'] (51789)
+  pattern: ['Gene'] -[TRANSCRIBED_TO]-> ['NonCodingRNA', 'Transcript'] (7652)
+  pattern: ['Gene'] -[TRANSCRIBED_TO]-> ['NonCodingRNA', 'Transcript', 'miRNA'] (435)
+  sample_1: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:212106", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:234900", "end_labels": ["Transcript"], "properties": {"source_resource": "network_integrated", "source_type": "network"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:137984", "start_labels": ["Gene"]}
+  sample_2: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:212117", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:266820", "end_labels": ["Transcript"], "properties": {"source_resource": "network_integrated", "source_type": "network"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:137985", "start_labels": ["Gene"]}
+  sample_3: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:212118", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:266821", "end_labels": ["Transcript"], "properties": {"source_resource": "network_integrated", "source_type": "network"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:137985", "start_labels": ["Gene"]}
+- ENCODES: 46060
+  properties: source_type, source_resource
+  pattern: ['Gene'] -[ENCODES]-> ['Protein'] (46060)
+  sample_1: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:212097", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:184280", "end_labels": ["Protein"], "properties": {"source_resource": "network_integrated", "source_type": "network"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:137984", "start_labels": ["Gene"]}
+  sample_2: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:212107", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:209044", "end_labels": ["Protein"], "properties": {"source_resource": "network_integrated", "source_type": "network"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:137985", "start_labels": ["Gene"]}
+  sample_3: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:212108", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:209045", "end_labels": ["Protein"], "properties": {"source_resource": "network_integrated", "source_type": "network"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:137985", "start_labels": ["Gene"]}
+- TRANSLATES_TO: 46060
+  properties: source_type, source_resource
+  pattern: ['Transcript'] -[TRANSLATES_TO]-> ['Protein'] (46060)
+  sample_1: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:777537", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:170309", "end_labels": ["Protein"], "properties": {"source_resource": "network_integrated", "source_type": "network"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:216387", "start_labels": ["Transcript"]}
+  sample_2: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:777538", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:170310", "end_labels": ["Protein"], "properties": {"source_resource": "network_integrated", "source_type": "network"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:216394", "start_labels": ["Transcript"]}
+  sample_3: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:777539", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:170311", "end_labels": ["Protein"], "properties": {"source_resource": "network_integrated", "source_type": "network"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:216395", "start_labels": ["Transcript"]}
+- MUTATION_CAUSES: 36350
+  properties: source_type, fact_id, confidence_tier, evidence_count, pmid_count, evidence_texts, evidence_pmids, evidence_titles, evidence_chunk_ids
+  pattern: ['LiteratureGene'] -[MUTATION_CAUSES]-> ['LiteraturePhenotype'] (36350)
+  sample_1: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:2", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:19288", "end_labels": ["LiteraturePhenotype"], "properties": {"confidence_tier": "high_single", "evidence_chunk_ids": ["22996643.pdf_chunk_0036"], "evidence_count": 1, "evidence_pmids": ["22996643"], "evidence_texts": ["deletion of PNPLA6 results in disruption of ER and aberrant or other forms of impaired tail development"], "evidence_titles": ["Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."], "fact_id": "E000002197", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256", "start_labels": ["LiteratureGene"]}
+  sample_2: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:131", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:8388", "end_labels": ["LiteraturePhenotype"], "properties": {"confidence_tier": "high_single", "evidence_chunk_ids": ["23897888.pdf_chunk_0045"], "evidence_count": 1, "evidence_pmids": ["23897888"], "evidence_texts": ["spastin M1 spastin, rabbit polyclonal anti-M6PR was raised to GST fused to a por- mutations are splice site, nonsense, or frameshift mutations that result in..."], "evidence_titles": ["An ESCRT-spastin interaction promotes fission of recycling tubules from the endosome."], "fact_id": "E000002976", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:258", "start_labels": ["LiteratureGene"]}
+  sample_3: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:132", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:8823", "end_labels": ["LiteraturePhenotype"], "properties": {"confidence_tier": "high_replicated", "evidence_chunk_ids": ["30082270.nxml_chunk_0043", "30082270.nxml_chunk_0145"], "evidence_count": 2, "evidence_pmids": ["30082270", "30082270"], "evidence_texts": ["The vast majority of spC68X/C68X homozygous mutants appeared smaller than their control siblings", "Some mutant larvae are smaller than their control siblings."], "evidence_titles": ["BMP- and neuropilin 1-mediated motor axon navigation relies on spastin alternative translation.", "BMP- and neuropilin 1-mediated motor axon navigation relies on spastin alternative translation."], "fact_id": "E000107256", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:258", "start_labels": ["LiteratureGene"]}
+- KNOCKDOWN_CAUSES: 25701
+  properties: source_type, fact_id, confidence_tier, evidence_count, pmid_count, evidence_texts, evidence_pmids, evidence_titles, evidence_chunk_ids
+  pattern: ['LiteratureGene'] -[KNOCKDOWN_CAUSES]-> ['LiteraturePhenotype'] (25701)
+  sample_1: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:15", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:8315", "end_labels": ["LiteraturePhenotype"], "properties": {"confidence_tier": "high_single", "evidence_chunk_ids": ["22996643.pdf_chunk_0017"], "evidence_count": 1, "evidence_pmids": ["22996643"], "evidence_texts": ["more apoptotic cells in pnpla6morphants than in control animals"], "evidence_titles": ["Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."], "fact_id": "E000002173", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256", "start_labels": ["LiteratureGene"]}
+  sample_2: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:16", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:8359", "end_labels": ["LiteraturePhenotype"], "properties": {"confidence_tier": "high_replicated", "evidence_chunk_ids": ["22996643.pdf_chunk_0027", "22996643.nxml_chunk_0115"], "evidence_count": 2, "evidence_pmids": ["22996643", "22996643"], "evidence_texts": ["developmental abnormalities including curly tail, short AP axis and small eyes", "Decreased pnpla6 activity in embryonic zebrafish resulted in developmental abnormalities including curly tail, short AP axis and small eyes."], "evidence_titles": ["Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.", "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."], "fact_id": "E000002188", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256", "start_labels": ["LiteratureGene"]}
+  sample_3: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:17", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:8447", "end_labels": ["LiteraturePhenotype"], "properties": {"confidence_tier": "high_single", "evidence_chunk_ids": ["22996643.nxml_chunk_0023"], "evidence_count": 1, "evidence_pmids": ["22996643"], "evidence_texts": ["there were more apoptotic cells in pnpla6 morphants than in control animals"], "evidence_titles": ["Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."], "fact_id": "E000046770", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256", "start_labels": ["LiteratureGene"]}
+- REQUIRED_FOR: 21339
+  properties: source_type, fact_id, confidence_tier, evidence_count, pmid_count, evidence_texts, evidence_pmids, evidence_titles, evidence_chunk_ids
+  pattern: ['LiteratureGene'] -[REQUIRED_FOR]-> ['LiteratureProcess'] (21339)
+  sample_1: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:85", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:85912", "end_labels": ["LiteratureProcess"], "properties": {"confidence_tier": "high_single", "evidence_chunk_ids": ["22996643.nxml_chunk_0116"], "evidence_count": 1, "evidence_pmids": ["22996643"], "evidence_texts": ["our in vivo studies revealed several new functions for pnpla6 in motor neuron development, AP axis development and eye development"], "evidence_titles": ["Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."], "fact_id": "E000046794", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256", "start_labels": ["LiteratureGene"]}
+  sample_2: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:86", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:85916", "end_labels": ["LiteratureProcess"], "properties": {"confidence_tier": "high_replicated", "evidence_chunk_ids": ["22996643.nxml_chunk_0040", "22996643.nxml_chunk_0120"], "evidence_count": 2, "evidence_pmids": ["22996643", "22996643"], "evidence_texts": ["We constructed three mutant pnpla6 vectors (with D960A, S966A and D1086A point mutations) to test whether the esterase activity of PNPLA6 is required for its...", "the esterase activity of PNPLA6 is required for its function in neural development"], "evidence_titles": ["Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.", "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."], "fact_id": "E000046778", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256", "start_labels": ["LiteratureGene"]}
+  sample_3: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:87", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:89142", "end_labels": ["LiteratureProcess"], "properties": {"confidence_tier": "high_replicated", "evidence_chunk_ids": ["22996643.pdf_chunk_0001", "22996643.pdf_chunk_0010", "22996643.nxml_chunk_0007", "22996643.nxml_chunk_0036", "22996643.nxml_chunk_0061"], "evidence_count": 5, "evidence_pmids": ["22996643", "22996643", "22996643", "22996643", "22996643"], "evidence_texts": ["these results demonstrate an important role of PNPLA6 in motor neuron development", "reveal crucial functions for pnpla6in zebrafish motor neuron", "These results reveal crucial functions for pnpla6 in zebrafish motor neuron development", "pnpla6 morphants showed prominent motor neuron loss and defects of motor neuron axon outgrowth, including abnormal branching and truncation", "crucial functions for pnpla6 in zebrafish motor neuron development"], "evidence_titles": ["Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.", "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.", "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.", "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.", "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."], "fact_id": "E000002148", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256", "start_labels": ["LiteratureGene"]}
+- PARTICIPATES_IN: 20200
+  properties: source_type, source_resource
+  pattern: ['Gene'] -[PARTICIPATES_IN]-> ['Pathway'] (20200)
+  sample_1: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:212115", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:286859", "end_labels": ["Pathway"], "properties": {"source_resource": "Pathway", "source_type": "network"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:137985", "start_labels": ["Gene"]}
+  sample_2: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:212116", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:286930", "end_labels": ["Pathway"], "properties": {"source_resource": "Pathway", "source_type": "network"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:137985", "start_labels": ["Gene"]}
+  sample_3: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:213019", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:287001", "end_labels": ["Pathway"], "properties": {"source_resource": "Pathway", "source_type": "network"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:138051", "start_labels": ["Gene"]}
+- KNOCKOUT_CAUSES: 18154
+  properties: source_type, fact_id, confidence_tier, evidence_count, pmid_count, evidence_texts, evidence_pmids, evidence_titles, evidence_chunk_ids
+  pattern: ['LiteratureGene'] -[KNOCKOUT_CAUSES]-> ['LiteraturePhenotype'] (18154)
+  sample_1: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:209", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:13057", "end_labels": ["LiteraturePhenotype"], "properties": {"confidence_tier": "high_single", "evidence_chunk_ids": ["32315314.nxml_chunk_0137"], "evidence_count": 1, "evidence_pmids": ["32315314"], "evidence_texts": ["lack of Spastin reduced size, weight and BMI in 3 months old KO fish compared with wild-type littermates"], "evidence_titles": ["Spastin mutations impair coordination between lipid droplet dispersion and reticulum."], "fact_id": "E000133233", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:258", "start_labels": ["LiteratureGene"]}
+  sample_2: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:210", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:19317", "end_labels": ["LiteraturePhenotype"], "properties": {"confidence_tier": "high_replicated", "evidence_chunk_ids": ["23897888.pdf_chunk_0009", "23897888.nxml_chunk_0091"], "evidence_count": 2, "evidence_pmids": ["23897888", "23897888"], "evidence_texts": ["cells lacking spastin have increased et al., 2011). The ESCRT-III complex carries out the final mem- tubulation of early endosomal compartments", "cells lacking spastin have increased tubulation of early endosomal compartments"], "evidence_titles": ["An ESCRT-spastin interaction promotes fission of recycling tubules from the endosome.", "An ESCRT-spastin interaction promotes fission of recycling tubules from the endosome."], "fact_id": "E000002955", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:258", "start_labels": ["LiteratureGene"]}
+  sample_3: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:211", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:19318", "end_labels": ["LiteraturePhenotype"], "properties": {"confidence_tier": "high_replicated", "evidence_chunk_ids": ["23897888.pdf_chunk_0009", "23897888.nxml_chunk_0091"], "evidence_count": 2, "evidence_pmids": ["23897888", "23897888"], "evidence_texts": ["cells lacking spastin have increased et al., 2011). The ESCRT-III complex carries out the final mem- tubulation of early endosomal compartments and defective...", "cells lacking spastin have ... defective endosomal sorting of recycling cargo through these compartments and away from degradation"], "evidence_titles": ["An ESCRT-spastin interaction promotes fission of recycling tubules from the endosome.", "An ESCRT-spastin interaction promotes fission of recycling tubules from the endosome."], "fact_id": "E000002956", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:258", "start_labels": ["LiteratureGene"]}
+- REGULATES: 15755
+  properties: source_type, fact_id, confidence_tier, evidence_count, pmid_count, evidence_texts, evidence_pmids, evidence_titles, evidence_chunk_ids
+  pattern: ['LiteratureGene'] -[REGULATES]-> ['LiteratureProcess'] (15755)
+  sample_1: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:3", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:84875", "end_labels": ["LiteratureProcess"], "properties": {"confidence_tier": "medium_weak_relation_replicated", "evidence_chunk_ids": ["22996643.pdf_chunk_0001", "22996643.pdf_chunk_0010", "22996643.nxml_chunk_0043", "22996643.nxml_chunk_0087"], "evidence_count": 4, "evidence_pmids": ["22996643", "22996643", "22996643", "22996643"], "evidence_texts": ["Our results also revealed the involvement of BMP signaling in pnpla6 knockdown phenotypes", "through its ability to inhibit the BMP signaling pathway", "pnpla6 is an inhibitor of BMP signaling", "Upregulation of BMP signaling in pnpla6 MO morphants"], "evidence_titles": ["Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.", "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.", "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.", "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."], "fact_id": "E000002149", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256", "start_labels": ["LiteratureGene"]}
+  sample_2: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:4", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:89754", "end_labels": ["LiteratureProcess"], "properties": {"confidence_tier": "medium_weak_relation_replicated", "evidence_chunk_ids": ["22996643.nxml_chunk_0007", "22996643.nxml_chunk_0061"], "evidence_count": 2, "evidence_pmids": ["22996643", "22996643"], "evidence_texts": ["at least in part through its ability to inhibit the BMP signaling pathway", "through its ability to inhibit the BMP signaling pathway"], "evidence_titles": ["Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.", "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."], "fact_id": "E000046765", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256", "start_labels": ["LiteratureGene"]}
+  sample_3: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:99", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:84875", "end_labels": ["LiteratureProcess"], "properties": {"confidence_tier": "low_weak_relation", "evidence_chunk_ids": ["31920481.nxml_chunk_0024"], "evidence_count": 1, "evidence_pmids": ["31920481"], "evidence_texts": ["Mao et al. (2015) discovered that slc33a1 knockdown led to motor axonopathy through upregulation of BMP signaling, a pathway that regulates axonal growth, gu..."], "evidence_titles": ["Swimming in Deep Water: Zebrafish Modeling of Complicated Forms of Hereditary Spastic Paraplegia and Spastic Ataxia."], "fact_id": "E000128719", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:257", "start_labels": ["LiteratureGene"]}
+- ASSOCIATED_WITH: 11919
+  properties: source_type, fact_id, confidence_tier, evidence_count, pmid_count, evidence_texts, evidence_pmids, evidence_titles, evidence_chunk_ids
+  pattern: ['LiteratureGene'] -[ASSOCIATED_WITH]-> ['LiteraturePhenotype'] (11919)
+  sample_1: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:5", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:10661", "end_labels": ["LiteraturePhenotype"], "properties": {"confidence_tier": "low_weak_relation", "evidence_chunk_ids": ["22996643.nxml_chunk_0079"], "evidence_count": 1, "evidence_pmids": ["22996643"], "evidence_texts": ["curved body axis of pnpla6 morphants"], "evidence_titles": ["Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."], "fact_id": "E000046788", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256", "start_labels": ["LiteratureGene"]}
+  sample_2: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:6", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:19295", "end_labels": ["LiteraturePhenotype"], "properties": {"confidence_tier": "low_weak_relation", "evidence_chunk_ids": ["22996643.nxml_chunk_0033"], "evidence_count": 1, "evidence_pmids": ["22996643"], "evidence_texts": ["Upregulation of BMP signaling in pnpla6 MO morphants."], "evidence_titles": ["Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."], "fact_id": "E000046771", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256", "start_labels": ["LiteratureGene"]}
+  sample_3: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:238", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:16960", "end_labels": ["LiteraturePhenotype"], "properties": {"confidence_tier": "low_weak_relation", "evidence_chunk_ids": ["23897888.pdf_chunk_0034"], "evidence_count": 1, "evidence_pmids": ["23897888"], "evidence_texts": ["Injection of MOspast resulted in a significant decrease in larval mobility, occasionally associated with a curved tail phenotype"], "evidence_titles": ["An ESCRT-spastin interaction promotes fission of recycling tubules from the endosome."], "fact_id": "E000002965", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:258", "start_labels": ["LiteratureGene"]}
+- OVEREXPRESSION_CAUSES: 8260
+  properties: source_type, fact_id, confidence_tier, evidence_count, pmid_count, evidence_texts, evidence_pmids, evidence_titles, evidence_chunk_ids
+  pattern: ['LiteratureGene'] -[OVEREXPRESSION_CAUSES]-> ['LiteraturePhenotype'] (8260)
+  sample_1: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:110", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:19344", "end_labels": ["LiteraturePhenotype"], "properties": {"confidence_tier": "medium", "evidence_chunk_ids": ["30082270.nxml_chunk_0035"], "evidence_count": 1, "evidence_pmids": ["30082270"], "evidence_texts": ["the overexpression of human M87 rescued the morphological, locomotion and sMN defects of ATG2 morphants"], "evidence_titles": ["BMP- and neuropilin 1-mediated motor axon navigation relies on spastin alternative translation."], "fact_id": "E000107255", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:258", "start_labels": ["LiteratureGene"]}
+  sample_2: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:111", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:19375", "end_labels": ["LiteraturePhenotype"], "properties": {"confidence_tier": "medium", "evidence_chunk_ids": ["32315314.nxml_chunk_0033"], "evidence_count": 1, "evidence_pmids": ["32315314"], "evidence_texts": ["Overexpression of wild-type Spastin M1 (red) triggers the retraction of ER leading to the accumulation of bigger LDs close to the nucleus."], "evidence_titles": ["Spastin mutations impair coordination between lipid droplet dispersion and reticulum."], "fact_id": "E000133202", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:258", "start_labels": ["LiteratureGene"]}
+  sample_3: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:112", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:19377", "end_labels": ["LiteraturePhenotype"], "properties": {"confidence_tier": "medium", "evidence_chunk_ids": ["32315314.nxml_chunk_0034"], "evidence_count": 1, "evidence_pmids": ["32315314"], "evidence_texts": ["Spastin long isoforms triggered a redistribution of LDs that accumulated around the nucleus"], "evidence_titles": ["Spastin mutations impair coordination between lipid droplet dispersion and reticulum."], "fact_id": "E000133204", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:258", "start_labels": ["LiteratureGene"]}
+- AFFECTS_DEVELOPMENT_OF: 6859
+  properties: source_type, fact_id, confidence_tier, evidence_count, pmid_count, evidence_texts, evidence_pmids, evidence_titles, evidence_chunk_ids
+  pattern: ['LiteratureGene'] -[AFFECTS_DEVELOPMENT_OF]-> ['LiteratureProcess'] (6859)
+  sample_1: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:7", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:84875", "end_labels": ["LiteratureProcess"], "properties": {"confidence_tier": "medium", "evidence_chunk_ids": ["22996643.nxml_chunk_0044"], "evidence_count": 1, "evidence_pmids": ["22996643"], "evidence_texts": ["both atl1 and pnpla6 genes affect BMP signaling"], "evidence_titles": ["Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."], "fact_id": "E000046783", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256", "start_labels": ["LiteratureGene"]}
+  sample_2: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:8", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:85912", "end_labels": ["LiteratureProcess"], "properties": {"confidence_tier": "medium", "evidence_chunk_ids": ["22996643.nxml_chunk_0036"], "evidence_count": 1, "evidence_pmids": ["22996643"], "evidence_texts": ["our in vivo studies revealed several new functions for pnpla6 in motor neuron development, AP axis development and eye development"], "evidence_titles": ["Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."], "fact_id": "E000046776", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256", "start_labels": ["LiteratureGene"]}
+  sample_3: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:9", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:89753", "end_labels": ["LiteratureProcess"], "properties": {"confidence_tier": "medium", "evidence_chunk_ids": ["22996643.pdf_chunk_0031"], "evidence_count": 1, "evidence_pmids": ["22996643"], "evidence_texts": ["motor neurons from pnpla6morphants (H) exhibit aberrant truncation and branching compared with control (E)"], "evidence_titles": ["Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."], "fact_id": "E000002195", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256", "start_labels": ["LiteratureGene"]}
+- RESCUES: 5629
+  properties: source_type, fact_id, confidence_tier, evidence_count, pmid_count, evidence_texts, evidence_pmids, evidence_titles, evidence_chunk_ids
+  pattern: ['LiteratureGene'] -[RESCUES]-> ['LiteraturePhenotype'] (5516)
+  pattern: ['LiteratureGene'] -[RESCUES]-> ['LiteratureDisease'] (113)
+  sample_1: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:78", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:19256", "end_labels": ["LiteraturePhenotype"], "properties": {"confidence_tier": "medium", "evidence_chunk_ids": ["22996643.pdf_chunk_0000"], "evidence_count": 1, "evidence_pmids": ["22996643"], "evidence_texts": ["The phenotypes in pnpla6 knockdown morphants were rescued by the introduction of wild-type"], "evidence_titles": ["Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."], "fact_id": "E000002147", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256", "start_labels": ["LiteratureGene"]}
+  sample_2: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:79", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:19278", "end_labels": ["LiteraturePhenotype"], "properties": {"confidence_tier": "medium", "evidence_chunk_ids": ["22996643.pdf_chunk_0020", "22996643.nxml_chunk_0016"], "evidence_count": 2, "evidence_pmids": ["22996643", "22996643"], "evidence_texts": ["The abnormal phenotype caused by pnpla6 knockdown can be rescued by co-injection of human PNPLA6 mRNA", "The abnormal phenotype caused by pnpla6 knockdown can be rescued by co-injection of human PNPLA6 mRNA"], "evidence_titles": ["Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.", "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."], "fact_id": "E000002181", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256", "start_labels": ["LiteratureGene"]}
+  sample_3: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:80", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:19287", "end_labels": ["LiteraturePhenotype"], "properties": {"confidence_tier": "medium", "evidence_chunk_ids": ["22996643.pdf_chunk_0030"], "evidence_count": 1, "evidence_pmids": ["22996643"], "evidence_texts": ["human wild-type mRNA together with the pnpla6MO significantly rescued all the abnormalities in pnpla6 morphants"], "evidence_titles": ["Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."], "fact_id": "E000002194", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256", "start_labels": ["LiteratureGene"]}
+- MODEL_OF: 1993
+  properties: source_type, fact_id, confidence_tier, evidence_count, pmid_count, evidence_texts, evidence_pmids, evidence_titles, evidence_chunk_ids
+  pattern: ['LiteratureGene'] -[MODEL_OF]-> ['LiteratureDisease'] (1993)
+  sample_1: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:12", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:136423", "end_labels": ["LiteratureDisease"], "properties": {"confidence_tier": "medium", "evidence_chunk_ids": ["22996643.pdf_chunk_0026", "22996643.pdf_chunk_0039", "22996643.nxml_chunk_0045", "22996643.nxml_chunk_0125"], "evidence_count": 4, "evidence_pmids": ["22996643", "22996643", "22996643", "22996643"], "evidence_texts": ["Here, we describe a vertebrate model of pnpla6 insufficiency.", "This zebrafish model offers the Tools (Philomath, OR). One translation blocking morpholino opportunity to study the irregularities in BMP signaling or in oth...", "we have described a zebrafish model of neural dysfunction as a result of the knockdown of the pnpla6 gene, which is responsible for HSP in humans", "we have described a zebrafish model of neural dysfunction as a result of the knockdown of the pnpla6 gene, which is responsible for HSP in humans."], "evidence_titles": ["Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.", "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.", "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish.", "Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."], "fact_id": "E000002186", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256", "start_labels": ["LiteratureGene"]}
+  sample_2: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:13", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:136424", "end_labels": ["LiteratureDisease"], "properties": {"confidence_tier": "medium", "evidence_chunk_ids": ["22996643.pdf_chunk_0038"], "evidence_count": 1, "evidence_pmids": ["22996643"], "evidence_texts": ["we have described a zebrafish model of neural phenotype dysfunction as a result of the knockdown of the pnpla6gene"], "evidence_titles": ["Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."], "fact_id": "E000002200", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256", "start_labels": ["LiteratureGene"]}
+  sample_3: {"element_id": "5:758688c5-0ea5-43a5-aa73-0e67fe8109fb:14", "end_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:136425", "end_labels": ["LiteratureDisease"], "properties": {"confidence_tier": "medium", "evidence_chunk_ids": ["22996643.nxml_chunk_0035"], "evidence_count": 1, "evidence_pmids": ["22996643"], "evidence_texts": ["Here, we describe a vertebrate model of pnpla6 insufficiency."], "evidence_titles": ["Knockdown of Pnpla6 protein results in motor neuron defects in zebrafish."], "fact_id": "E000046774", "pmid_count": 1, "source_type": "literature"}, "start_element_id": "4:758688c5-0ea5-43a5-aa73-0e67fe8109fb:256", "start_labels": ["LiteratureGene"]}
+[inspect-neo4j-schema 20:55:18] 完成阶段: 关系类型、属性与连接模式统计
+[inspect-neo4j-schema 20:55:18] 脚本执行完成
+[inspect-neo4j-schema 20:55:18] 关闭 Neo4j driver

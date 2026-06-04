@@ -1,0 +1,2 @@
+npm run dev -- --port 3000
+http://localhost:3000/IFishAgent/chat

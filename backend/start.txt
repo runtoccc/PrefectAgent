@@ -1,0 +1,38 @@
+docker run -d \
+  --name perfect_agent_db \
+  -p 127.0.0.1:5432:5432 \
+  -e POSTGRES_USER=guianpeng \
+  -e POSTGRES_PASSWORD=123456 \
+  -e POSTGRES_DB=perfect_agent \
+  postgres:latest
+#迁移数据库
+alembic revision --autogenerate -m "create users table"
+alembic upgrade head
+#启动fastapi
+docker start perfect-agent-postgres 
+python -m uvicorn main:app --host 127.0.0.1 --port 8000
+python tests/graph/test_chat_api_auth_cli_demo.py
+#neo4j
+docker rm -f neo4j-ifish
+
+docker create \
+  --name neo4j-ifish \
+  -p 7474:7474 \
+  -p 7687:7687 \
+  -e NEO4J_AUTH=neo4j/123456 \
+  -e NEO4J_dbms_security_auth__minimum__password__length=6 \
+  neo4j:latest
+
+docker run --rm --volumes-from neo4j-ifish alpine mkdir -p /data/dumps
+
+docker cp /home/pengga/PerfectAgent/backend/data/ifishagent-kg.dump neo4j-ifish:/data/dumps/neo4j.dump
+
+docker run --rm \
+  --user=7474:7474 \
+  --volumes-from neo4j-ifish \
+  neo4j:latest \
+  neo4j-admin database load --from-path=/data/dumps --overwrite-destination=true neo4j
+
+docker start neo4j-ifish
+
+docker logs -f neo4j-ifish
